@@ -1,0 +1,48 @@
+{
+  "level_id": 12,
+  "chapter_id": 4,
+  "chapter_title": "Hidden Island",
+  "title": "The Sea Cave",
+  "subtitle": "Below the Lighthouse Cliffs",
+  "background_key": "backgrounds/room_12.png",
+  "intro_text": "Echoes ripple over an underground pool lit by turquoise reflections. Carved steps lead toward a bronze sea-door etched with the royal crest.",
+  "objective_text": "Survey the carved sea-door and unlock the Tide Gate Mechanism.",
+  "completion_text": "Chapter 4 complete! The bronze door groans open into the Sunken Chamber.",
+  "box_title": "Tide Gate Mechanism",
+  "box_description": "Ancient counterweights paired with Alexander's modern dial lock.",
+  "suspect_id": null,
+  "is_finale": false,
+  "requires_clues_for_box": 1,
+  "hotspots": [
+    {
+      "id": "l12_crest",
+      "label": "Royal Seal Engraving",
+      "kind": "clue",
+      "rect": [
+        180,
+        360,
+        195,
+        130
+      ],
+      "inspect_text": "Twin sapphire arcs surround the motto: 'Truth and Crown Travel Together.'",
+      "sprite_key": "objects/map",
+      "clue_id": "clue_royal_motto",
+      "clue_title": "Motto of the Heart",
+      "clue_description": "Confirms the reliquary holds both treasure AND the royal archive ledger.",
+      "is_critical_clue": false
+    },
+    {
+      "id": "l12_box",
+      "label": "Tide Gate Mechanism",
+      "kind": "box",
+      "rect": [
+        895,
+        395,
+        200,
+        155
+      ],
+      "inspect_text": "Solve the 5 locks to enter Chapter 5: Final Revelation.",
+      "sprite_key": "objects/box"
+    }
+  ]
+}

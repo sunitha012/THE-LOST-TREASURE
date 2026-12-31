@@ -1,0 +1,64 @@
+{
+  "level_id": 4,
+  "chapter_id": 2,
+  "chapter_title": "Secrets of the Past",
+  "title": "The Private Archive",
+  "subtitle": "Blackwood Holdings \u2014 1998 Files",
+  "background_key": "backgrounds/room_04.png",
+  "intro_text": "Steel filing cabinets line a dim hallway. Folder #42 \u2014 'Heart Expedition Funding' \u2014 has two stapled balance sheets with mismatched totals.",
+  "objective_text": "Inspect the forged funding ledger and unlock the Audit Cabinet.",
+  "completion_text": "Confirmed: 40,000 coins vanished right before the 1998 expedition sailed.",
+  "box_title": "Audit Strongbox",
+  "box_description": "Protected by a 5-digit financial audit lock.",
+  "suspect_id": null,
+  "is_finale": false,
+  "requires_clues_for_box": 1,
+  "hotspots": [
+    {
+      "id": "l4_ledger",
+      "label": "Forged Funding Ledger",
+      "kind": "clue",
+      "rect": [
+        190,
+        385,
+        200,
+        130
+      ],
+      "inspect_text": "Page 2 lists a secret wire of 40,000 to 'Meridian Syndicate' signed by R. Vance.",
+      "sprite_key": "objects/clue_doc",
+      "clue_id": "clue_forged_ledger",
+      "clue_title": "Forged 1998 Ledger",
+      "clue_description": "Proves Richard Vance secretly wired expedition funds to a black-market syndicate.",
+      "is_critical_clue": true
+    },
+    {
+      "id": "l4_stamp",
+      "label": "Archive Stamp Card",
+      "kind": "item",
+      "rect": [
+        530,
+        420,
+        155,
+        105
+      ],
+      "inspect_text": "Entry pass for the Harbor Master's office across town.",
+      "sprite_key": "objects/letter",
+      "item_id": "item_harbor_pass",
+      "item_name": "Harbor Office Pass",
+      "item_description": "Grants access to sealed 1998 maritime shipping logs."
+    },
+    {
+      "id": "l4_box",
+      "label": "Audit Strongbox",
+      "kind": "box",
+      "rect": [
+        900,
+        390,
+        200,
+        150
+      ],
+      "inspect_text": "Five digits lock the syndicate's telegram receipt.",
+      "sprite_key": "objects/box"
+    }
+  ]
+}

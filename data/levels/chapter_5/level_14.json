@@ -1,0 +1,48 @@
+{
+  "level_id": 14,
+  "chapter_id": 5,
+  "chapter_title": "Final Revelation",
+  "title": "The Sunken Ledger Room",
+  "subtitle": "Royal Archive Vault",
+  "background_key": "backgrounds/room_14.png",
+  "intro_text": "Marble pillars rise around a raised stone lectern. Water reflects golden mosaics as the ancient maritime ledger glimmers behind glass.",
+  "objective_text": "Recover the Maritime Ledger and unlock the Tribunal Lockbox.",
+  "completion_text": "The royal ledger is yours \u2014 only the Heart of the Kingdom remains!",
+  "box_title": "Tribunal Lockbox",
+  "box_description": "Secures the sealed court dossier exposing the Meridian Syndicate.",
+  "suspect_id": null,
+  "is_finale": false,
+  "requires_clues_for_box": 1,
+  "hotspots": [
+    {
+      "id": "l14_ledger",
+      "label": "Ancient Maritime Ledger",
+      "kind": "clue",
+      "rect": [
+        185,
+        375,
+        210,
+        130
+      ],
+      "inspect_text": "Matches Alexander's modern coordinates \u2014 authenticating the entire archive.",
+      "sprite_key": "objects/clue_doc",
+      "clue_id": "clue_royal_ledger",
+      "clue_title": "The Sunken Maritime Ledger",
+      "clue_description": "Historical document proving rightful stewardship of the royal archive.",
+      "is_critical_clue": true
+    },
+    {
+      "id": "l14_box",
+      "label": "Tribunal Lockbox",
+      "kind": "box",
+      "rect": [
+        895,
+        395,
+        205,
+        150
+      ],
+      "inspect_text": "Unlock the final dossier before naming the saboteur in Level 15.",
+      "sprite_key": "objects/box"
+    }
+  ]
+}

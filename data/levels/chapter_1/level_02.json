@@ -1,0 +1,64 @@
+{
+  "level_id": 2,
+  "chapter_id": 1,
+  "chapter_title": "Mansion Mystery",
+  "title": "Alexander's Study",
+  "subtitle": "Blackwood Manor \u2014 Upstairs",
+  "background_key": "backgrounds/room_02.png",
+  "intro_text": "Bookshelves tower over a carved oak desk. An antique map lies pinned beneath a cracked compass, and pages of a leather diary sit half-burned in the grate.",
+  "objective_text": "Examine the map and diary scraps to unlock the Study Cipher Chest.",
+  "completion_text": "Inside lies a torn map corner pointing toward Blackwood's private archive.",
+  "box_title": "Study Cipher Chest",
+  "box_description": "Five rotating brass rings etched with arithmetic and Python glyphs.",
+  "suspect_id": null,
+  "is_finale": false,
+  "requires_clues_for_box": 1,
+  "hotspots": [
+    {
+      "id": "l2_map",
+      "label": "Torn Treasure Map",
+      "kind": "clue",
+      "rect": [
+        165,
+        380,
+        210,
+        130
+      ],
+      "inspect_text": "The map circles Blackwood Cove at bearing 270 degrees west of the mainland pier.",
+      "sprite_key": "objects/map",
+      "clue_id": "clue_map_bearing",
+      "clue_title": "Map Bearing: 270\u00b0 West",
+      "clue_description": "Alexander marked a hidden cove directly west (270\u00b0) of the old pier.",
+      "is_critical_clue": false
+    },
+    {
+      "id": "l2_diary",
+      "label": "Charred Diary Entry",
+      "kind": "item",
+      "rect": [
+        510,
+        430,
+        150,
+        105
+      ],
+      "inspect_text": "Only the final line survives: 'Trust no partner when the ledger stops balancing.'",
+      "sprite_key": "objects/diary",
+      "item_id": "item_charred_diary",
+      "item_name": "Charred Diary",
+      "item_description": "Warns about a partner manipulating the 1998 expedition ledger."
+    },
+    {
+      "id": "l2_box",
+      "label": "Study Cipher Chest",
+      "kind": "box",
+      "rect": [
+        900,
+        395,
+        200,
+        150
+      ],
+      "inspect_text": "Alexander's desk safe holds his hidden archive pass.",
+      "sprite_key": "objects/box"
+    }
+  ]
+}

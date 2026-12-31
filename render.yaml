@@ -1,0 +1,22 @@
+# Render Blueprint — FREE TIER ($0/month) + Free External PostgreSQL (Neon / Supabase)
+# No paid plans, no paid disks. Set DATABASE_URL in Render Dashboard Environment.
+
+services:
+  - type: web
+    name: the-lost-treasure
+    runtime: python
+    plan: free
+    buildCommand: pip install -r requirements-prod.txt
+    startCommand: gunicorn --workers 2 --threads 4 --timeout 30 --bind 0.0.0.0:$PORT wsgi:app
+    healthCheckPath: /api/health
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.13.3
+      - key: TLT_SECRET_KEY
+        generateValue: true
+      - key: TLT_HTTPS
+        value: "1"
+      - key: TLT_PUBLIC_MODE
+        value: "1"
+      - key: DATABASE_URL
+        sync: false

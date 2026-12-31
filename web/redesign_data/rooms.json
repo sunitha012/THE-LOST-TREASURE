@@ -1,0 +1,3318 @@
+[
+  {
+    "level_id": 1,
+    "chapter_id": 1,
+    "chapter_title": "The Forgotten Mansion",
+    "title": "Grand Entrance Study",
+    "password": "CRYPT",
+    "safe_title": "Brass Wall Safe",
+    "intro_text": "A warm brass lamp illuminates dust motes across Alexander Blackwood's forgotten study. Twelve intriguing objects wait inside \u2014 five conceal coded letters.",
+    "objective_text": "Investigate objects across the room, solve 5 questions to collect the 5 letters, then unlock the hidden Brass Wall Safe.",
+    "completion_text": "The wall safe swings open with a brass chime! Inside lies the iron key to Alexander's Secret Library upstairs.",
+    "suspect_id": null,
+    "is_finale": false,
+    "background_url": "/static/art/rooms/room_01.png",
+    "fallback_bg_url": "/assets/backgrounds/room_01.png",
+    "objects": [
+      {
+        "id": "m1_bookshelf",
+        "label": "Tall Bookshelf",
+        "kind": "question",
+        "rect_pct": {
+          "left": 3,
+          "top": 18,
+          "width": 13,
+          "height": 56
+        },
+        "text": "Behind a leather-bound atlas lies an etched brass riddle plate!",
+        "q_index": 0
+      },
+      {
+        "id": "m1_desk",
+        "label": "Antique Writing Desk",
+        "kind": "inspect",
+        "rect_pct": {
+          "left": 11,
+          "top": 56,
+          "width": 20,
+          "height": 26
+        },
+        "text": "Fresh scratches gleam beside the brass lamp. Someone searched this desk in a hurry."
+      },
+      {
+        "id": "m1_drawer",
+        "label": "Locked Desk Drawer",
+        "kind": "question",
+        "rect_pct": {
+          "left": 15,
+          "top": 70,
+          "width": 12,
+          "height": 16
+        },
+        "text": "A tiny combination latch hides a folded note inside the desk drawer.",
+        "q_index": 1
+      },
+      {
+        "id": "m1_painting",
+        "label": "Storm Ship Painting",
+        "kind": "clue",
+        "rect_pct": {
+          "left": 26,
+          "top": 20,
+          "width": 16,
+          "height": 26
+        },
+        "text": "A brass plaque reads 'S.S. Horizon \u2014 Oct 18, 1998'. Behind the frame is a faint scratch mark!",
+        "clue_id": "clue_wax_seal",
+        "clue_title": "Wax-Sealed Letter (1998-10-14)",
+        "clue_description": "Dated October 14, 1998 \u2014 four days before the storm \u2014 sealed with 'E.W.'",
+        "is_critical": true
+      },
+      {
+        "id": "m1_photos",
+        "label": "Old Photographs",
+        "kind": "inspect",
+        "rect_pct": {
+          "left": 29,
+          "top": 50,
+          "width": 11,
+          "height": 16
+        },
+        "text": "Alexander stands beside three companions: Richard, Eleanor, and Victor. Richard's face is faintly smudged."
+      },
+      {
+        "id": "m1_clock",
+        "label": "Grandfather Clock",
+        "kind": "question",
+        "rect_pct": {
+          "left": 43,
+          "top": 17,
+          "width": 11,
+          "height": 61
+        },
+        "text": "Stopped forever at 11:40 PM \u2014 the exact minute the lighthouse beacon went dark. A riddle rests inside the pendulum door!",
+        "q_index": 2
+      },
+      {
+        "id": "m1_letters",
+        "label": "Scattered Letters",
+        "kind": "item",
+        "rect_pct": {
+          "left": 16,
+          "top": 52,
+          "width": 9,
+          "height": 12
+        },
+        "text": "You pick up a tarnished East Wing Key tangled among wax-sealed envelopes.",
+        "item_id": "item_manor_key",
+        "item_name": "East Wing Key",
+        "item_description": "Unlocks old mahogany cabinets across Blackwood Manor."
+      },
+      {
+        "id": "m1_fireplace",
+        "label": "Stone Fireplace",
+        "kind": "question",
+        "rect_pct": {
+          "left": 60,
+          "top": 46,
+          "width": 18,
+          "height": 34
+        },
+        "text": "Warm embers illuminate soot-marked stone runes etched along the mantel!",
+        "q_index": 3
+      },
+      {
+        "id": "m1_globe",
+        "label": "Antique Globe",
+        "kind": "question",
+        "rect_pct": {
+          "left": 74,
+          "top": 52,
+          "width": 10,
+          "height": 26
+        },
+        "text": "Spinning the globe reveals a brass compass dial hidden beneath the equator!",
+        "q_index": 4
+      },
+      {
+        "id": "m1_cabinet",
+        "label": "Curio Cabinet",
+        "kind": "inspect",
+        "rect_pct": {
+          "left": 90,
+          "top": 22,
+          "width": 8,
+          "height": 56
+        },
+        "text": "Antique jars and compasses line the shelves. Wait \u2014 one brass hinge beside it gleams oddly fresh..."
+      },
+      {
+        "id": "m1_compartment",
+        "label": "Hidden Compartment",
+        "kind": "inspect",
+        "rect_pct": {
+          "left": 54,
+          "top": 62,
+          "width": 7,
+          "height": 12
+        },
+        "text": "A loose floorboard reveals a scrap: 'Look beside the tall cabinet to enter the 5-letter word.'"
+      },
+      {
+        "id": "m1_safe",
+        "label": "Secret Brass Wall Safe",
+        "kind": "safe",
+        "rect_pct": {
+          "left": 79,
+          "top": 36,
+          "width": 10,
+          "height": 24
+        },
+        "text": "A concealed 5-letter brass dial safe recessed beside the cabinet!"
+      }
+    ],
+    "questions": [
+      {
+        "id": "r01_py",
+        "subject": "Python & Programming",
+        "format": "predict_output",
+        "difficulty": 1,
+        "letter": "C",
+        "prompt": "Predict the output of this Python snippet:",
+        "payload": {
+          "code": "x = 4\ny = 3\nprint(x * 2 + y)",
+          "options": [
+            "10",
+            "11",
+            "14",
+            "9"
+          ],
+          "answer": "11"
+        },
+        "hint": "Multiply before adding.",
+        "explanation": "4 * 2 is 8, and 8 + 3 = 11.",
+        "letter_index": 0
+      },
+      {
+        "id": "r01_lr",
+        "subject": "Logical Reasoning & Aptitude",
+        "format": "short_answer",
+        "difficulty": 1,
+        "letter": "R",
+        "prompt": "Find the next number in the grandfather clock sequence: 2, 6, 12, 20, ?",
+        "payload": {
+          "answer": "30"
+        },
+        "hint": "Check the gaps: +4, +6, +8...",
+        "explanation": "Gaps grow by +2 each step, so 20 + 10 = 30.",
+        "letter_index": 1
+      },
+      {
+        "id": "r01_en",
+        "subject": "English Grammar & Vocabulary",
+        "format": "mcq",
+        "difficulty": 1,
+        "letter": "Y",
+        "prompt": "Choose the best synonym for 'clandestine' (found in Alexander's note):",
+        "payload": {
+          "options": [
+            "Public",
+            "Secretive",
+            "Careless",
+            "Noisy"
+          ],
+          "answer": "Secretive"
+        },
+        "hint": "Think of hidden, private meetings.",
+        "explanation": "'Clandestine' means kept secret or concealed.",
+        "letter_index": 2
+      },
+      {
+        "id": "r01_ma",
+        "subject": "Mathematics",
+        "format": "short_answer",
+        "difficulty": 1,
+        "letter": "P",
+        "prompt": "If 15% of 200 coins are silver, how many silver coins are there?",
+        "payload": {
+          "answer": "30"
+        },
+        "hint": "10% is 20 and 5% is 10.",
+        "explanation": "0.15 \u00d7 200 = 30 silver coins.",
+        "letter_index": 3
+      },
+      {
+        "id": "r01_cs",
+        "subject": "Computer Science & GK",
+        "format": "mcq",
+        "difficulty": 1,
+        "letter": "T",
+        "prompt": "Which data structure follows LIFO (Last In, First Out)?",
+        "payload": {
+          "options": [
+            "Queue",
+            "Stack",
+            "Array",
+            "Graph"
+          ],
+          "answer": "Stack"
+        },
+        "hint": "Think of a stack of old books.",
+        "explanation": "A Stack pops the most recently pushed item first.",
+        "letter_index": 4
+      }
+    ]
+  },
+  {
+    "level_id": 2,
+    "chapter_id": 1,
+    "chapter_title": "The Forgotten Mansion",
+    "title": "Alexander's Secret Library",
+    "password": "DIARY",
+    "safe_title": "Iron-and-Brass Puzzle Chest",
+    "intro_text": "Moonlight pours through stained glass onto towering bookshelves and an oak map table. Uncover the 5 letters hidden around the library.",
+    "objective_text": "Solve the 5 library riddles to reveal the password, then unlock the Iron-and-Brass Puzzle Chest.",
+    "completion_text": "The chest springs open, revealing a cellar pass pointing to the Clockwork Vault beneath the manor.",
+    "suspect_id": null,
+    "is_finale": false,
+    "background_url": "/static/art/rooms/room_02.png",
+    "fallback_bg_url": "/assets/backgrounds/room_02.png",
+    "objects": [
+      {
+        "id": "m2_shelf",
+        "label": "Towering Bookshelves",
+        "kind": "question",
+        "rect_pct": {
+          "left": 4,
+          "top": 14,
+          "width": 18,
+          "height": 62
+        },
+        "text": "A hollow encyclopedia hides a Python parchment card.",
+        "q_index": 0
+      },
+      {
+        "id": "m2_ladder",
+        "label": "Rolling Brass Ladder",
+        "kind": "inspect",
+        "rect_pct": {
+          "left": 18,
+          "top": 22,
+          "width": 9,
+          "height": 54
+        },
+        "text": "The ladder rails still show shiny scrape marks \u2014 someone reached the top shelf recently."
+      },
+      {
+        "id": "m2_map",
+        "label": "Unrolled Treasure Map",
+        "kind": "clue",
+        "rect_pct": {
+          "left": 26,
+          "top": 56,
+          "width": 16,
+          "height": 22
+        },
+        "text": "Blackwood Cove is circled at bearing 270\u00b0 West of the mainland pier.",
+        "clue_id": "clue_map_bearing",
+        "clue_title": "Map Bearing: 270\u00b0 West",
+        "clue_description": "Alexander circled a hidden cove directly west of the old pier.",
+        "is_critical": false
+      },
+      {
+        "id": "m2_diary",
+        "label": "Charred Leather Diary",
+        "kind": "item",
+        "rect_pct": {
+          "left": 37,
+          "top": 62,
+          "width": 11,
+          "height": 16
+        },
+        "text": "Only one line survives: 'Trust no partner when the ledger stops balancing.'",
+        "item_id": "item_charred_diary",
+        "item_name": "Charred Diary",
+        "item_description": "Warns about a partner manipulating the 1998 ledger."
+      },
+      {
+        "id": "m2_window",
+        "label": "Stained-Glass Window",
+        "kind": "question",
+        "rect_pct": {
+          "left": 44,
+          "top": 12,
+          "width": 16,
+          "height": 36
+        },
+        "text": "Colored rays frame a etched logic glyph across the sill.",
+        "q_index": 1
+      },
+      {
+        "id": "m2_chair",
+        "label": "Velvet Armchair",
+        "kind": "question",
+        "rect_pct": {
+          "left": 60,
+          "top": 48,
+          "width": 15,
+          "height": 30
+        },
+        "text": "Inside the cushion sits a folded grammar riddle note.",
+        "q_index": 2
+      },
+      {
+        "id": "m2_candelabra",
+        "label": "Silver Candelabra",
+        "kind": "question",
+        "rect_pct": {
+          "left": 72,
+          "top": 42,
+          "width": 10,
+          "height": 22
+        },
+        "text": "Stamped wax numbers underneath hide a math clue.",
+        "q_index": 3
+      },
+      {
+        "id": "m2_curtain",
+        "label": "Draped Velvet Curtain",
+        "kind": "question",
+        "rect_pct": {
+          "left": 82,
+          "top": 14,
+          "width": 10,
+          "height": 42
+        },
+        "text": "Behind the heavy drape lies a CS cipher tag!",
+        "q_index": 4
+      },
+      {
+        "id": "m2_safe",
+        "label": "Iron-and-Brass Chest",
+        "kind": "safe",
+        "rect_pct": {
+          "left": 78,
+          "top": 56,
+          "width": 18,
+          "height": 28
+        },
+        "text": "Five rotating letter rings lock the cellar key inside."
+      }
+    ],
+    "questions": [
+      {
+        "id": "r02_py",
+        "subject": "Python & Programming",
+        "format": "code_write",
+        "difficulty": 1,
+        "letter": "D",
+        "prompt": "Write a function `double_num(n)` that returns twice the value of `n`.",
+        "payload": {
+          "starter_code": "def double_num(n):\n    pass\n",
+          "test_cases": [
+            {
+              "call": "double_num(4)",
+              "expected": 8
+            },
+            {
+              "call": "double_num(-3)",
+              "expected": -6
+            }
+          ]
+        },
+        "hint": "Return `n * 2`.",
+        "explanation": "`def double_num(n): return n * 2` passes every test.",
+        "letter_index": 0
+      },
+      {
+        "id": "r02_lr",
+        "subject": "Logical Reasoning & Aptitude",
+        "format": "mcq",
+        "difficulty": 1,
+        "letter": "I",
+        "prompt": "If 3 detectives search 3 rooms in 3 minutes, how long do 9 detectives take for 9 rooms?",
+        "payload": {
+          "options": [
+            "1 min",
+            "3 min",
+            "9 min",
+            "27 min"
+          ],
+          "answer": "3 min"
+        },
+        "hint": "Each detective searches one room in parallel.",
+        "explanation": "Working simultaneously, 9 rooms still take 3 minutes.",
+        "letter_index": 1
+      },
+      {
+        "id": "r02_en",
+        "subject": "English Grammar & Vocabulary",
+        "format": "mcq",
+        "difficulty": 1,
+        "letter": "A",
+        "prompt": "Choose the grammatically correct sentence:",
+        "payload": {
+          "options": [
+            "Neither of the clues were clear.",
+            "Neither of the clues was clear.",
+            "Neither clue were clear.",
+            "Neither of clues was clear."
+          ],
+          "answer": "Neither of the clues was clear."
+        },
+        "hint": "'Neither' takes a singular verb.",
+        "explanation": "'Neither of the clues was clear.' is correct.",
+        "letter_index": 2
+      },
+      {
+        "id": "r02_ma",
+        "subject": "Mathematics",
+        "format": "short_answer",
+        "difficulty": 1,
+        "letter": "R",
+        "prompt": "What is the interior angle sum (in degrees) of a triangle?",
+        "payload": {
+          "answer": "180"
+        },
+        "hint": "Standard Euclidean geometry.",
+        "explanation": "The three interior angles of any triangle sum to 180\u00b0.",
+        "letter_index": 3
+      },
+      {
+        "id": "r02_cs",
+        "subject": "Computer Science & GK",
+        "format": "mcq",
+        "difficulty": 1,
+        "letter": "Y",
+        "prompt": "How many bits make up 1 byte?",
+        "payload": {
+          "options": [
+            "4",
+            "8",
+            "16",
+            "32"
+          ],
+          "answer": "8"
+        },
+        "hint": "A single ASCII character fits in 1 byte.",
+        "explanation": "1 byte equals 8 bits (256 possible values).",
+        "letter_index": 4
+      }
+    ]
+  },
+  {
+    "level_id": 3,
+    "chapter_id": 1,
+    "chapter_title": "The Forgotten Mansion",
+    "title": "The Clockwork Vault",
+    "password": "VAULT",
+    "safe_title": "Steel Circular Vault Safe",
+    "intro_text": "Giant interlocking brass gears frame a damp stone basement. Fresh red clay footprints prove Richard or an agent was here days ago.",
+    "objective_text": "Investigate the vault machinery, collect all 5 letters, and unlock the circular vault door.",
+    "completion_text": "Chapter 1 complete! Inside sits an archive receipt pointing directly to Blackwood Holdings' 1998 files.",
+    "suspect_id": null,
+    "is_finale": false,
+    "background_url": "/static/art/rooms/room_03.png",
+    "fallback_bg_url": "/assets/backgrounds/room_03.png",
+    "objects": [
+      {
+        "id": "m3_gears",
+        "label": "Interlocking Brass Gears",
+        "kind": "question",
+        "rect_pct": {
+          "left": 4,
+          "top": 14,
+          "width": 18,
+          "height": 52
+        },
+        "text": "A stamped brass plate wedged between two gears holds a Python challenge.",
+        "q_index": 0
+      },
+      {
+        "id": "m3_bench",
+        "label": "Wooden Workbench",
+        "kind": "question",
+        "rect_pct": {
+          "left": 22,
+          "top": 50,
+          "width": 17,
+          "height": 26
+        },
+        "text": "Chalk marks on the bench spell a logic riddle.",
+        "q_index": 1
+      },
+      {
+        "id": "m3_loupe",
+        "label": "Brass Magnifier",
+        "kind": "item",
+        "rect_pct": {
+          "left": 26,
+          "top": 44,
+          "width": 8,
+          "height": 11
+        },
+        "text": "Alexander's jeweler loupe makes micro-engraved dates effortless to read.",
+        "item_id": "item_loupe",
+        "item_name": "Brass Magnifier",
+        "item_description": "Reveals faint stamp dates on old receipts and ledgers."
+      },
+      {
+        "id": "m3_grate",
+        "label": "Floor Grate & Cufflink",
+        "kind": "clue",
+        "rect_pct": {
+          "left": 42,
+          "top": 68,
+          "width": 18,
+          "height": 16
+        },
+        "text": "A gold cufflink engraved 'R.V.' gleams beside wet red clay!",
+        "clue_id": "clue_cufflink_rv",
+        "clue_title": "Gold Cufflink 'R.V.'",
+        "clue_description": "Dropped near the vault floor by someone with Richard Vance's initials.",
+        "is_critical": true
+      },
+      {
+        "id": "m3_lantern",
+        "label": "Oil Lantern",
+        "kind": "question",
+        "rect_pct": {
+          "left": 35,
+          "top": 36,
+          "width": 9,
+          "height": 18
+        },
+        "text": "An etched glass word riddle glows softly around the wick.",
+        "q_index": 2
+      },
+      {
+        "id": "m3_display",
+        "label": "Pocket Watch Pedestal",
+        "kind": "question",
+        "rect_pct": {
+          "left": 60,
+          "top": 42,
+          "width": 16,
+          "height": 30
+        },
+        "text": "Five stopped watches form a math sequence!",
+        "q_index": 3
+      },
+      {
+        "id": "m3_blueprints",
+        "label": "Dusty Blueprints",
+        "kind": "question",
+        "rect_pct": {
+          "left": 50,
+          "top": 20,
+          "width": 14,
+          "height": 24
+        },
+        "text": "Technical notes include an old SQL riddle!",
+        "q_index": 4
+      },
+      {
+        "id": "m3_safe",
+        "label": "Circular Vault Safe",
+        "kind": "safe",
+        "rect_pct": {
+          "left": 78,
+          "top": 28,
+          "width": 18,
+          "height": 48
+        },
+        "text": "A massive riveted 5-letter steel vault guards Chapter 2."
+      }
+    ],
+    "questions": [
+      {
+        "id": "r03_py",
+        "subject": "Python & Programming",
+        "format": "predict_output",
+        "difficulty": 1,
+        "letter": "V",
+        "prompt": "What does this Python slice print?",
+        "payload": {
+          "code": "nums = [10, 20, 30, 40, 50]\nprint(nums[1:4])",
+          "options": [
+            "[10, 20, 30]",
+            "[20, 30, 40]",
+            "[20, 30, 40, 50]",
+            "[10, 20, 30, 40]"
+          ],
+          "answer": "[20, 30, 40]"
+        },
+        "hint": "Start is inclusive; stop is exclusive.",
+        "explanation": "Indices 1, 2, 3 give [20, 30, 40].",
+        "letter_index": 0
+      },
+      {
+        "id": "r03_lr",
+        "subject": "Logical Reasoning & Aptitude",
+        "format": "short_answer",
+        "difficulty": 1,
+        "letter": "A",
+        "prompt": "A 3-digit lock sums to 12. First digit is double the third; middle digit is 3. First digit?",
+        "payload": {
+          "answer": "6"
+        },
+        "hint": "Solve 2x + 3 + x = 12.",
+        "explanation": "x = 3, so the first digit (2x) is 6.",
+        "letter_index": 1
+      },
+      {
+        "id": "r03_en",
+        "subject": "English Grammar & Vocabulary",
+        "format": "mcq",
+        "difficulty": 1,
+        "letter": "U",
+        "prompt": "Choose the best antonym for 'obscure':",
+        "payload": {
+          "options": [
+            "Hidden",
+            "Clear",
+            "Dim",
+            "Vague"
+          ],
+          "answer": "Clear"
+        },
+        "hint": "Look for the opposite of hard-to-see.",
+        "explanation": "'Clear' is the direct antonym of 'obscure'.",
+        "letter_index": 2
+      },
+      {
+        "id": "r03_ma",
+        "subject": "Mathematics",
+        "format": "short_answer",
+        "difficulty": 1,
+        "letter": "L",
+        "prompt": "What is 7 \u00d7 8 + 14?",
+        "payload": {
+          "answer": "70"
+        },
+        "hint": "Compute 7 \u00d7 8 first.",
+        "explanation": "56 + 14 = 70.",
+        "letter_index": 3
+      },
+      {
+        "id": "r03_cs",
+        "subject": "Computer Science & GK",
+        "format": "mcq",
+        "difficulty": 1,
+        "letter": "T",
+        "prompt": "Which SQL clause filters rows BEFORE GROUP BY aggregation?",
+        "payload": {
+          "options": [
+            "HAVING",
+            "WHERE",
+            "ORDER BY",
+            "LIMIT"
+          ],
+          "answer": "WHERE"
+        },
+        "hint": "HAVING filters groups; the other filters raw rows.",
+        "explanation": "WHERE filters rows before grouping.",
+        "letter_index": 4
+      }
+    ]
+  },
+  {
+    "level_id": 4,
+    "chapter_id": 2,
+    "chapter_title": "The Secret Code",
+    "title": "The Private Archive",
+    "password": "AUDIT",
+    "safe_title": "Brass Audit Strongbox",
+    "intro_text": "Rows of steel filing cabinets hold the 1998 expedition records. Folder #42 reveals suspicious bank transfers.",
+    "objective_text": "Uncover the forged ledger, solve all 5 archive puzzles, and open the Audit Strongbox.",
+    "completion_text": "Confirmed: 40,000 coins vanished right before the 1998 expedition sailed \u2014 signed R. Vance!",
+    "suspect_id": null,
+    "is_finale": false,
+    "background_url": "/static/art/rooms/room_04.png",
+    "fallback_bg_url": "/assets/backgrounds/room_04.png",
+    "objects": [
+      {
+        "id": "m4_files",
+        "label": "Green Filing Cabinets",
+        "kind": "question",
+        "rect_pct": {
+          "left": 4,
+          "top": 18,
+          "width": 18,
+          "height": 56
+        },
+        "text": "Drawer #42 holds a Python audit puzzle.",
+        "q_index": 0
+      },
+      {
+        "id": "m4_desk",
+        "label": "Audit Desk & Lamp",
+        "kind": "question",
+        "rect_pct": {
+          "left": 24,
+          "top": 52,
+          "width": 20,
+          "height": 28
+        },
+        "text": "Margin notes hide a percentage deduction problem.",
+        "q_index": 1
+      },
+      {
+        "id": "m4_ledger",
+        "label": "Forged Funding Ledger",
+        "kind": "clue",
+        "rect_pct": {
+          "left": 28,
+          "top": 44,
+          "width": 14,
+          "height": 16
+        },
+        "text": "A secret wire of 40,000 to 'Meridian Syndicate' signed by R. Vance!",
+        "clue_id": "clue_forged_ledger",
+        "clue_title": "Forged 1998 Ledger",
+        "clue_description": "Proves Richard Vance secretly wired expedition funds to a black-market syndicate.",
+        "is_critical": true
+      },
+      {
+        "id": "m4_phone",
+        "label": "Rotary Telephone",
+        "kind": "question",
+        "rect_pct": {
+          "left": 48,
+          "top": 36,
+          "width": 12,
+          "height": 22
+        },
+        "text": "A sticky note beneath the dial holds an English spelling check.",
+        "q_index": 2
+      },
+      {
+        "id": "m4_board",
+        "label": "Evidence Pinboard",
+        "kind": "question",
+        "rect_pct": {
+          "left": 61,
+          "top": 20,
+          "width": 18,
+          "height": 34
+        },
+        "text": "Red yarn connects a linear equation right beside the 1998 dates.",
+        "q_index": 3
+      },
+      {
+        "id": "m4_calendar",
+        "label": "1998 Wall Calendar",
+        "kind": "question",
+        "rect_pct": {
+          "left": 48,
+          "top": 16,
+          "width": 12,
+          "height": 20
+        },
+        "text": "October 18 is circled alongside a CS complexity question.",
+        "q_index": 4
+      },
+      {
+        "id": "m4_pass",
+        "label": "Harbor Office Pass",
+        "kind": "item",
+        "rect_pct": {
+          "left": 64,
+          "top": 58,
+          "width": 11,
+          "height": 14
+        },
+        "text": "An old brass entry card for Dockhouse 4.",
+        "item_id": "item_harbor_pass",
+        "item_name": "Harbor Office Pass",
+        "item_description": "Grants entry to the sealed 1998 maritime logs."
+      },
+      {
+        "id": "m4_safe",
+        "label": "Audit Strongbox",
+        "kind": "safe",
+        "rect_pct": {
+          "left": 80,
+          "top": 38,
+          "width": 17,
+          "height": 38
+        },
+        "text": "Five golden dials lock the syndicate's telegram receipt."
+      }
+    ],
+    "questions": [
+      {
+        "id": "r04_py",
+        "subject": "Python & Programming",
+        "format": "code_write",
+        "difficulty": 2,
+        "letter": "A",
+        "prompt": "Write `count_evens(nums)` returning how many even numbers are in `nums`.",
+        "payload": {
+          "starter_code": "def count_evens(nums):\n    pass\n",
+          "test_cases": [
+            {
+              "call": "count_evens([1, 2, 3, 4, 6])",
+              "expected": 3
+            },
+            {
+              "call": "count_evens([])",
+              "expected": 0
+            }
+          ]
+        },
+        "hint": "Use `n % 2 == 0`.",
+        "explanation": "`return sum(1 for n in nums if n % 2 == 0)`.",
+        "letter_index": 0
+      },
+      {
+        "id": "r04_lr",
+        "subject": "Logical Reasoning & Aptitude",
+        "format": "short_answer",
+        "difficulty": 2,
+        "letter": "U",
+        "prompt": "A 40,000 ledger drops by 25%. What balance remains?",
+        "payload": {
+          "answer": "30000"
+        },
+        "hint": "One quarter of 40,000 is 10,000.",
+        "explanation": "40,000 - 10,000 = 30,000.",
+        "letter_index": 1
+      },
+      {
+        "id": "r04_en",
+        "subject": "English Grammar & Vocabulary",
+        "format": "mcq",
+        "difficulty": 2,
+        "letter": "D",
+        "prompt": "Pick the correctly spelled word:",
+        "payload": {
+          "options": [
+            "Occurence",
+            "Occurrence",
+            "Occurance",
+            "Ocurrence"
+          ],
+          "answer": "Occurrence"
+        },
+        "hint": "Double 'c' and double 'r'.",
+        "explanation": "'Occurrence' has two c's and two r's.",
+        "letter_index": 2
+      },
+      {
+        "id": "r04_ma",
+        "subject": "Mathematics",
+        "format": "short_answer",
+        "difficulty": 2,
+        "letter": "I",
+        "prompt": "If 3x - 5 = 16, what is x?",
+        "payload": {
+          "answer": "7"
+        },
+        "hint": "Add 5 to both sides first.",
+        "explanation": "3x = 21 \u2192 x = 7.",
+        "letter_index": 3
+      },
+      {
+        "id": "r04_cs",
+        "subject": "Computer Science & GK",
+        "format": "mcq",
+        "difficulty": 2,
+        "letter": "T",
+        "prompt": "What is the time complexity of binary search on a sorted list?",
+        "payload": {
+          "options": [
+            "O(1)",
+            "O(log n)",
+            "O(n)",
+            "O(n log n)"
+          ],
+          "answer": "O(log n)"
+        },
+        "hint": "Each step cuts the search space in half.",
+        "explanation": "Halving gives O(log n) complexity.",
+        "letter_index": 4
+      }
+    ]
+  },
+  {
+    "level_id": 5,
+    "chapter_id": 2,
+    "chapter_title": "The Secret Code",
+    "title": "The Harbor Office",
+    "password": "SKIFF",
+    "safe_title": "Iron Dockmaster Safe",
+    "intro_text": "Salt air hangs heavy inside Dockhouse 4. Through the fogged window lies a moored wooden skiff matching the burned logbook.",
+    "objective_text": "Decode the harbor records, collect 5 letters, and unlock the Dockmaster Safe.",
+    "completion_text": "A carbon copy survives: Skiff #7 launched west at 23:15 \u2014 AFTER the storm broke!",
+    "suspect_id": null,
+    "is_finale": false,
+    "background_url": "/static/art/rooms/room_05.png",
+    "fallback_bg_url": "/assets/backgrounds/room_05.png",
+    "objects": [
+      {
+        "id": "m5_rope",
+        "label": "Coiled Rope & Oilskins",
+        "kind": "question",
+        "rect_pct": {
+          "left": 4,
+          "top": 22,
+          "width": 16,
+          "height": 52
+        },
+        "text": "Tucked inside the oilskin pocket is a Python note.",
+        "q_index": 0
+      },
+      {
+        "id": "m5_desk",
+        "label": "Harbormaster Desk",
+        "kind": "question",
+        "rect_pct": {
+          "left": 22,
+          "top": 52,
+          "width": 20,
+          "height": 28
+        },
+        "text": "A departure-time riddle is scribbled on the blotter.",
+        "q_index": 1
+      },
+      {
+        "id": "m5_log",
+        "label": "Burned Harbor Log",
+        "kind": "clue",
+        "rect_pct": {
+          "left": 26,
+          "top": 42,
+          "width": 14,
+          "height": 15
+        },
+        "text": "Kerosene stains cover one line: 'Skiff #7 departed 23:15.'",
+        "clue_id": "clue_burned_log",
+        "clue_title": "Skiff #7 Departure (23:15)",
+        "clue_description": "Someone burned proof that a rescue boat sailed west after the beacon died.",
+        "is_critical": true
+      },
+      {
+        "id": "m5_window",
+        "label": "Fogged Pier Window",
+        "kind": "question",
+        "rect_pct": {
+          "left": 44,
+          "top": 18,
+          "width": 20,
+          "height": 34
+        },
+        "text": "Condensation reveals a faint vocabulary prompt etched in brass.",
+        "q_index": 2
+      },
+      {
+        "id": "m5_chart",
+        "label": "Framed Tide Charts",
+        "kind": "question",
+        "rect_pct": {
+          "left": 65,
+          "top": 24,
+          "width": 15,
+          "height": 28
+        },
+        "text": "Dock dimensions form a right-triangle math puzzle.",
+        "q_index": 3
+      },
+      {
+        "id": "m5_bell",
+        "label": "Brass Ship Bell",
+        "kind": "question",
+        "rect_pct": {
+          "left": 66,
+          "top": 54,
+          "width": 11,
+          "height": 18
+        },
+        "text": "Engraved underneath: a network security question.",
+        "q_index": 4
+      },
+      {
+        "id": "m5_safe",
+        "label": "Iron Dockmaster Safe",
+        "kind": "safe",
+        "rect_pct": {
+          "left": 80,
+          "top": 42,
+          "width": 16,
+          "height": 36
+        },
+        "text": "Enter the 5-letter harbor password to open the backup log."
+      }
+    ],
+    "questions": [
+      {
+        "id": "r05_py",
+        "subject": "Python & Programming",
+        "format": "predict_output",
+        "difficulty": 2,
+        "letter": "S",
+        "prompt": "Predict the output of this dict lookup:",
+        "payload": {
+          "code": "d = {'a': 1, 'b': 2}\nprint(d.get('c', 9) + d['b'])",
+          "options": [
+            "KeyError",
+            "2",
+            "11",
+            "10"
+          ],
+          "answer": "11"
+        },
+        "hint": "`.get()` returns the default when a key is missing.",
+        "explanation": "9 + 2 = 11.",
+        "letter_index": 0
+      },
+      {
+        "id": "r05_lr",
+        "subject": "Logical Reasoning & Aptitude",
+        "format": "mcq",
+        "difficulty": 2,
+        "letter": "K",
+        "prompt": "A skiff departs at 23:15 and sails 2h 35m. When does it arrive?",
+        "payload": {
+          "options": [
+            "01:40",
+            "01:50",
+            "02:00",
+            "02:10"
+          ],
+          "answer": "01:50"
+        },
+        "hint": "Add 2 hours first, then 35 minutes.",
+        "explanation": "23:15 + 2h35m = 01:50.",
+        "letter_index": 1
+      },
+      {
+        "id": "r05_en",
+        "subject": "English Grammar & Vocabulary",
+        "format": "mcq",
+        "difficulty": 2,
+        "letter": "I",
+        "prompt": "What does 'corroborate' mean in an investigation?",
+        "payload": {
+          "options": [
+            "Contradict",
+            "Confirm with evidence",
+            "Forget",
+            "Hide"
+          ],
+          "answer": "Confirm with evidence"
+        },
+        "hint": "Two clues pointing the same way corroborate each other.",
+        "explanation": "'Corroborate' means confirm or support.",
+        "letter_index": 2
+      },
+      {
+        "id": "r05_ma",
+        "subject": "Mathematics",
+        "format": "short_answer",
+        "difficulty": 2,
+        "letter": "F",
+        "prompt": "A rectangular dock is 12 m by 5 m. What is its diagonal length (in meters)?",
+        "payload": {
+          "answer": "13"
+        },
+        "hint": "Pythagorean triple: 5-12-?",
+        "explanation": "sqrt(12\u00b2 + 5\u00b2) = sqrt(169) = 13 m.",
+        "letter_index": 3
+      },
+      {
+        "id": "r05_cs",
+        "subject": "Computer Science & GK",
+        "format": "mcq",
+        "difficulty": 2,
+        "letter": "F",
+        "prompt": "Which protocol encrypts HTTP traffic with TLS?",
+        "payload": {
+          "options": [
+            "FTP",
+            "SMTP",
+            "HTTPS",
+            "DNS"
+          ],
+          "answer": "HTTPS"
+        },
+        "hint": "Look for the secure HTTP variant.",
+        "explanation": "HTTPS secures web traffic over TLS.",
+        "letter_index": 4
+      }
+    ]
+  },
+  {
+    "level_id": 6,
+    "chapter_id": 2,
+    "chapter_title": "The Secret Code",
+    "title": "The Telegraph Room",
+    "password": "MORSE",
+    "safe_title": "Brass Dispatch Lockbox",
+    "intro_text": "Dusty ticker tapes coil beside gleaming brass Morse keys. One final strip from October 18 holds the smoking gun.",
+    "objective_text": "Solve the 5 telegraph puzzles, collect the password letters, and crack the Dispatch Lockbox.",
+    "completion_text": "Chapter 2 complete! The sabotage telegram summons all three suspects for questioning.",
+    "suspect_id": null,
+    "is_finale": false,
+    "background_url": "/static/art/rooms/room_06.png",
+    "fallback_bg_url": "/assets/backgrounds/room_06.png",
+    "objects": [
+      {
+        "id": "m6_tapes",
+        "label": "Ticker Tape Cubbies",
+        "kind": "question",
+        "rect_pct": {
+          "left": 4,
+          "top": 18,
+          "width": 17,
+          "height": 56
+        },
+        "text": "A coiled tape reveals a Python list comprehension.",
+        "q_index": 0
+      },
+      {
+        "id": "m6_console",
+        "label": "Morse Operator Console",
+        "kind": "question",
+        "rect_pct": {
+          "left": 22,
+          "top": 46,
+          "width": 22,
+          "height": 30
+        },
+        "text": "Tap out the letter-sum aptitude clue!",
+        "q_index": 1
+      },
+      {
+        "id": "m6_wire",
+        "label": "Sabotage Telegraph Strip",
+        "kind": "clue",
+        "rect_pct": {
+          "left": 28,
+          "top": 34,
+          "width": 14,
+          "height": 14
+        },
+        "text": "Timestamp 21:40: 'CUT LANTERN BEFORE MIDNIGHT. COORDINATES DELIVERED.'",
+        "clue_id": "clue_sabotage_wire",
+        "clue_title": "Sabotage Telegram (21:40)",
+        "clue_description": "Two hours before midnight, a wire ordered the cove beacon disabled.",
+        "is_critical": true
+      },
+      {
+        "id": "m6_clock",
+        "label": "Station Wall Clock",
+        "kind": "question",
+        "rect_pct": {
+          "left": 46,
+          "top": 16,
+          "width": 14,
+          "height": 24
+        },
+        "text": "A telegraph brevity note hides behind the pendulum.",
+        "q_index": 2
+      },
+      {
+        "id": "m6_map",
+        "label": "Regional Storm Map",
+        "kind": "question",
+        "rect_pct": {
+          "left": 62,
+          "top": 20,
+          "width": 16,
+          "height": 28
+        },
+        "text": "Storm frequencies encode an exponent math puzzle.",
+        "q_index": 3
+      },
+      {
+        "id": "m6_radio",
+        "label": "Radio Transceiver",
+        "kind": "question",
+        "rect_pct": {
+          "left": 60,
+          "top": 50,
+          "width": 16,
+          "height": 26
+        },
+        "text": "A sticker on the dial poses an OOP design riddle.",
+        "q_index": 4
+      },
+      {
+        "id": "m6_key",
+        "label": "Telegraph Brass Key",
+        "kind": "item",
+        "rect_pct": {
+          "left": 38,
+          "top": 66,
+          "width": 11,
+          "height": 14
+        },
+        "text": "Engraved with serial code '404'.",
+        "item_id": "item_signal_key",
+        "item_name": "Telegraph Key #404",
+        "item_description": "Matches the lighthouse transmitter panel."
+      },
+      {
+        "id": "m6_safe",
+        "label": "Brass Dispatch Lockbox",
+        "kind": "safe",
+        "rect_pct": {
+          "left": 80,
+          "top": 38,
+          "width": 17,
+          "height": 38
+        },
+        "text": "Enter the 5-letter station password."
+      }
+    ],
+    "questions": [
+      {
+        "id": "r06_py",
+        "subject": "Python & Programming",
+        "format": "predict_output",
+        "difficulty": 2,
+        "letter": "M",
+        "prompt": "What does this list comprehension print?",
+        "payload": {
+          "code": "print([x * x for x in range(1, 5) if x % 2 == 1])",
+          "options": [
+            "[1, 4, 9, 16]",
+            "[1, 9]",
+            "[4, 16]",
+            "[1, 3]"
+          ],
+          "answer": "[1, 9]"
+        },
+        "hint": "Only odd numbers 1 and 3 pass.",
+        "explanation": "1\u00b2=1 and 3\u00b2=9 \u2192 [1, 9].",
+        "letter_index": 0
+      },
+      {
+        "id": "r06_lr",
+        "subject": "Logical Reasoning & Aptitude",
+        "format": "short_answer",
+        "difficulty": 2,
+        "letter": "O",
+        "prompt": "If A=1, B=2, ..., Z=26, what is the sum of 'CODE'?",
+        "payload": {
+          "answer": "27"
+        },
+        "hint": "C=3, O=15, D=4, E=5.",
+        "explanation": "3 + 15 + 4 + 5 = 27.",
+        "letter_index": 1
+      },
+      {
+        "id": "r06_en",
+        "subject": "English Grammar & Vocabulary",
+        "format": "mcq",
+        "difficulty": 2,
+        "letter": "R",
+        "prompt": "Choose the word meaning 'brief and clearly expressed':",
+        "payload": {
+          "options": [
+            "Verbose",
+            "Concise",
+            "Ambiguous",
+            "Erratic"
+          ],
+          "answer": "Concise"
+        },
+        "hint": "Telegraph messages had to be concise.",
+        "explanation": "'Concise' means short and clear.",
+        "letter_index": 2
+      },
+      {
+        "id": "r06_ma",
+        "subject": "Mathematics",
+        "format": "short_answer",
+        "difficulty": 2,
+        "letter": "S",
+        "prompt": "What is 2^6 (2 raised to the 6th power)?",
+        "payload": {
+          "answer": "64"
+        },
+        "hint": "Double from 2^5 = 32.",
+        "explanation": "2^6 = 64.",
+        "letter_index": 3
+      },
+      {
+        "id": "r06_cs",
+        "subject": "Computer Science & GK",
+        "format": "mcq",
+        "difficulty": 2,
+        "letter": "E",
+        "prompt": "Which OOP principle lets different screens share `.draw()` with unique behavior?",
+        "payload": {
+          "options": [
+            "Polymorphism",
+            "Normalization",
+            "Hashing",
+            "Caching"
+          ],
+          "answer": "Polymorphism"
+        },
+        "hint": "Means 'many forms'.",
+        "explanation": "Polymorphism lets subclasses override a common interface.",
+        "letter_index": 4
+      }
+    ]
+  },
+  {
+    "level_id": 7,
+    "chapter_id": 3,
+    "chapter_title": "The Three Suspects",
+    "title": "Vance Estate Parlor",
+    "password": "GREED",
+    "safe_title": "Richard's Travel Folio",
+    "intro_text": "Crystal decanters glint beneath a stern chandelier. Richard Vance watches every move you make.",
+    "objective_text": "Question Richard Vance, uncover his doubled policy, solve 5 clues, and unlock his Travel Folio.",
+    "completion_text": "Richard's alibi cracks wide open! You seize shipping logs linking him to Blackwood Cove.",
+    "suspect_id": "richard",
+    "is_finale": false,
+    "background_url": "/static/art/rooms/room_07.png",
+    "fallback_bg_url": "/assets/backgrounds/room_07.png",
+    "objects": [
+      {
+        "id": "m7_suspect",
+        "label": "Richard Vance",
+        "kind": "suspect",
+        "rect_pct": {
+          "left": 40,
+          "top": 20,
+          "width": 20,
+          "height": 58
+        },
+        "text": "Speak directly with Alexander's guarded business partner.",
+        "suspect_id": "richard"
+      },
+      {
+        "id": "m7_receipt",
+        "label": "Doubled Insurance Policy",
+        "kind": "clue",
+        "rect_pct": {
+          "left": 18,
+          "top": 56,
+          "width": 16,
+          "height": 18
+        },
+        "text": "Policy #884 was doubled six days before the 1998 storm!",
+        "clue_id": "clue_insurance_policy",
+        "clue_title": "Doubled Policy (#884)",
+        "clue_description": "Richard doubled Alexander's policy six days before the disappearance.",
+        "is_critical": true
+      },
+      {
+        "id": "m7_q0",
+        "label": "Mahogany Bookcase",
+        "kind": "question",
+        "rect_pct": {
+          "left": 4,
+          "top": 18,
+          "width": 14,
+          "height": 52
+        },
+        "text": "A leather account book holds a recursion puzzle.",
+        "q_index": 0
+      },
+      {
+        "id": "m7_q1",
+        "label": "Parlor Fireplace",
+        "kind": "question",
+        "rect_pct": {
+          "left": 20,
+          "top": 22,
+          "width": 16,
+          "height": 30
+        },
+        "text": "Charred telegram bits spark a motive deduction.",
+        "q_index": 1
+      },
+      {
+        "id": "m7_q2",
+        "label": "Crystal Decanter Tray",
+        "kind": "question",
+        "rect_pct": {
+          "left": 62,
+          "top": 54,
+          "width": 14,
+          "height": 18
+        },
+        "text": "An engraved coaster tests your vocabulary.",
+        "q_index": 2
+      },
+      {
+        "id": "m7_q3",
+        "label": "Framed Charter Deed",
+        "kind": "question",
+        "rect_pct": {
+          "left": 62,
+          "top": 20,
+          "width": 16,
+          "height": 28
+        },
+        "text": "Average four estate valuations.",
+        "q_index": 3
+      },
+      {
+        "id": "m7_q4",
+        "label": "Wall Safe Panel",
+        "kind": "question",
+        "rect_pct": {
+          "left": 78,
+          "top": 18,
+          "width": 14,
+          "height": 22
+        },
+        "text": "An old code tag asks about HTTP status codes.",
+        "q_index": 4
+      },
+      {
+        "id": "m7_safe",
+        "label": "Richard's Travel Folio",
+        "kind": "safe",
+        "rect_pct": {
+          "left": 79,
+          "top": 44,
+          "width": 18,
+          "height": 34
+        },
+        "text": "Enter the 5-letter word defining Richard's motive."
+      }
+    ],
+    "questions": [
+      {
+        "id": "r07_py",
+        "subject": "Python & Programming",
+        "format": "predict_output",
+        "difficulty": 3,
+        "letter": "G",
+        "prompt": "What does `mystery(4)` return?",
+        "payload": {
+          "code": "def mystery(n):\n    return 1 if n <= 1 else n + mystery(n - 1)\nprint(mystery(4))",
+          "options": [
+            "4",
+            "7",
+            "10",
+            "24"
+          ],
+          "answer": "10"
+        },
+        "hint": "4 + 3 + 2 + 1.",
+        "explanation": "It sums 1..n, returning 10.",
+        "letter_index": 0
+      },
+      {
+        "id": "r07_lr",
+        "subject": "Logical Reasoning & Aptitude",
+        "format": "mcq",
+        "difficulty": 3,
+        "letter": "R",
+        "prompt": "Richard doubled policy #884 six days before the storm. Who had the financial motive?",
+        "payload": {
+          "options": [
+            "Richard Vance",
+            "Victor Hale",
+            "Eleanor Ward",
+            "No one"
+          ],
+          "answer": "Richard Vance"
+        },
+        "hint": "Check the forged ledger + policy clues.",
+        "explanation": "Evidence strongly implicates Richard.",
+        "letter_index": 1
+      },
+      {
+        "id": "r07_en",
+        "subject": "English Grammar & Vocabulary",
+        "format": "mcq",
+        "difficulty": 3,
+        "letter": "E",
+        "prompt": "Which word best describes excessive desire for wealth?",
+        "payload": {
+          "options": [
+            "Avarice",
+            "Altruism",
+            "Candor",
+            "Humility"
+          ],
+          "answer": "Avarice"
+        },
+        "hint": "Think of Chapter 3's password theme.",
+        "explanation": "'Avarice' means extreme greed for riches.",
+        "letter_index": 2
+      },
+      {
+        "id": "r07_ma",
+        "subject": "Mathematics",
+        "format": "short_answer",
+        "difficulty": 3,
+        "letter": "E",
+        "prompt": "What is the average of 12, 18, 24, and 26?",
+        "payload": {
+          "answer": "20"
+        },
+        "hint": "Sum and divide by 4.",
+        "explanation": "(12+18+24+26)/4 = 80/4 = 20.",
+        "letter_index": 3
+      },
+      {
+        "id": "r07_cs",
+        "subject": "Computer Science & GK",
+        "format": "mcq",
+        "difficulty": 3,
+        "letter": "D",
+        "prompt": "Which HTTP status code means 'Unauthorized'?",
+        "payload": {
+          "options": [
+            "200",
+            "302",
+            "401",
+            "500"
+          ],
+          "answer": "401"
+        },
+        "hint": "4xx are client errors.",
+        "explanation": "401 indicates authentication is required.",
+        "letter_index": 4
+      }
+    ]
+  },
+  {
+    "level_id": 8,
+    "chapter_id": 3,
+    "chapter_title": "The Three Suspects",
+    "title": "Eleanor's Reading Room",
+    "password": "TRUST",
+    "safe_title": "Annotated Research Case",
+    "intro_text": "Star charts and neatly labeled notebooks cover every wall. Eleanor studies you carefully.",
+    "objective_text": "Speak with Eleanor Ward, gather her cipher hint, collect 5 letters, and open her Research Case.",
+    "completion_text": "Eleanor shares the safe landing chart to Blackwood Cove \u2014 and admits sending the 2026 letter!",
+    "suspect_id": "eleanor",
+    "is_finale": false,
+    "background_url": "/static/art/rooms/room_08.png",
+    "fallback_bg_url": "/assets/backgrounds/room_08.png",
+    "objects": [
+      {
+        "id": "m8_suspect",
+        "label": "Eleanor Ward",
+        "kind": "suspect",
+        "rect_pct": {
+          "left": 40,
+          "top": 20,
+          "width": 20,
+          "height": 58
+        },
+        "text": "Question Alexander's loyal research assistant.",
+        "suspect_id": "eleanor"
+      },
+      {
+        "id": "m8_bookmark",
+        "label": "Encrypted Bookmark",
+        "kind": "clue",
+        "rect_pct": {
+          "left": 16,
+          "top": 52,
+          "width": 16,
+          "height": 18
+        },
+        "text": "Reads: 'Shift every letter back by 3 to read the island gate.'",
+        "clue_id": "clue_caesar_shift",
+        "clue_title": "Cipher Hint: Shift Back 3",
+        "clue_description": "Alexander used Caesar shifts of 3 across his island locks.",
+        "is_critical": false
+      },
+      {
+        "id": "m8_q0",
+        "label": "Research Desk",
+        "kind": "question",
+        "rect_pct": {
+          "left": 4,
+          "top": 22,
+          "width": 15,
+          "height": 50
+        },
+        "text": "A Python palindrome function is sketched in pencil.",
+        "q_index": 0
+      },
+      {
+        "id": "m8_q1",
+        "label": "Star Chart",
+        "kind": "question",
+        "rect_pct": {
+          "left": 20,
+          "top": 18,
+          "width": 16,
+          "height": 30
+        },
+        "text": "Caesar-shifted clue 'NHB' awaits decoding!",
+        "q_index": 1
+      },
+      {
+        "id": "m8_q2",
+        "label": "Tea Table",
+        "kind": "question",
+        "rect_pct": {
+          "left": 62,
+          "top": 54,
+          "width": 14,
+          "height": 20
+        },
+        "text": "An envelope tests vocabulary precision.",
+        "q_index": 2
+      },
+      {
+        "id": "m8_q3",
+        "label": "Brass Sextant",
+        "kind": "question",
+        "rect_pct": {
+          "left": 62,
+          "top": 22,
+          "width": 15,
+          "height": 28
+        },
+        "text": "Check the right-angle calibration.",
+        "q_index": 3
+      },
+      {
+        "id": "m8_q4",
+        "label": "Labelled Archive Box",
+        "kind": "question",
+        "rect_pct": {
+          "left": 78,
+          "top": 18,
+          "width": 14,
+          "height": 24
+        },
+        "text": "An OOP encapsulation question marks the lid.",
+        "q_index": 4
+      },
+      {
+        "id": "m8_safe",
+        "label": "Eleanor's Research Case",
+        "kind": "safe",
+        "rect_pct": {
+          "left": 79,
+          "top": 46,
+          "width": 18,
+          "height": 32
+        },
+        "text": "Enter the 5-letter word Eleanor demanded first."
+      }
+    ],
+    "questions": [
+      {
+        "id": "r08_py",
+        "subject": "Python & Programming",
+        "format": "code_write",
+        "difficulty": 3,
+        "letter": "T",
+        "prompt": "Write `is_palindrome(text)` returning True if `text` reads the same backward (case-insensitive).",
+        "payload": {
+          "starter_code": "def is_palindrome(text):\n    pass\n",
+          "test_cases": [
+            {
+              "call": "is_palindrome('Radar')",
+              "expected": true
+            },
+            {
+              "call": "is_palindrome('clue')",
+              "expected": false
+            }
+          ]
+        },
+        "hint": "Compare `s.lower()` to `s.lower()[::-1]`.",
+        "explanation": "`s = text.lower(); return s == s[::-1]`.",
+        "letter_index": 0
+      },
+      {
+        "id": "r08_lr",
+        "subject": "Logical Reasoning & Aptitude",
+        "format": "short_answer",
+        "difficulty": 3,
+        "letter": "R",
+        "prompt": "Decode Caesar-shifted 'NHB' by shifting each letter BACK by 3 (e.g., D\u2192A):",
+        "payload": {
+          "answer": "KEY"
+        },
+        "hint": "N\u2192K, H\u2192E, B wraps back to Y.",
+        "explanation": "Shifting back by 3 gives KEY.",
+        "letter_index": 1
+      },
+      {
+        "id": "r08_en",
+        "subject": "English Grammar & Vocabulary",
+        "format": "mcq",
+        "difficulty": 3,
+        "letter": "U",
+        "prompt": "Choose the word that means 'deserving confidence and belief':",
+        "payload": {
+          "options": [
+            "Dubious",
+            "Credible",
+            "Evasive",
+            "Fickle"
+          ],
+          "answer": "Credible"
+        },
+        "hint": "Eleanor's notes proved credible.",
+        "explanation": "'Credible' means believable and trustworthy.",
+        "letter_index": 2
+      },
+      {
+        "id": "r08_ma",
+        "subject": "Mathematics",
+        "format": "short_answer",
+        "difficulty": 3,
+        "letter": "S",
+        "prompt": "How many degrees are in a right angle?",
+        "payload": {
+          "answer": "90"
+        },
+        "hint": "One quarter of a full circle (360\u00b0).",
+        "explanation": "360 / 4 = 90\u00b0.",
+        "letter_index": 3
+      },
+      {
+        "id": "r08_cs",
+        "subject": "Computer Science & GK",
+        "format": "mcq",
+        "difficulty": 3,
+        "letter": "T",
+        "prompt": "Why do Python developers prefix internal attributes with `_`?",
+        "payload": {
+          "options": [
+            "Hardware lock",
+            "Signals encapsulation",
+            "Faster loops",
+            "Deletes attribute"
+          ],
+          "answer": "Signals encapsulation"
+        },
+        "hint": "Convention rather than hard restriction.",
+        "explanation": "A single leading underscore signals internal use.",
+        "letter_index": 4
+      }
+    ]
+  },
+  {
+    "level_id": 9,
+    "chapter_id": 3,
+    "chapter_title": "The Three Suspects",
+    "title": "Victor's Boathouse",
+    "password": "LOYAL",
+    "safe_title": "Victor's Iron Sea Chest",
+    "intro_text": "Sea salt, coiled hemp, and old oars fill the weathered boathouse. Victor gazes across the fogged harbor.",
+    "objective_text": "Confront Victor Hale gently, discover his rescue compass, solve 5 puzzles, and open his Sea Chest.",
+    "completion_text": "Chapter 3 complete! Victor hands you the nautical route to Blackwood's Hidden Island.",
+    "suspect_id": "victor",
+    "is_finale": false,
+    "background_url": "/static/art/rooms/room_09.png",
+    "fallback_bg_url": "/assets/backgrounds/room_09.png",
+    "objects": [
+      {
+        "id": "m9_suspect",
+        "label": "Victor Hale",
+        "kind": "suspect",
+        "rect_pct": {
+          "left": 40,
+          "top": 20,
+          "width": 20,
+          "height": 58
+        },
+        "text": "Speak with Alexander's old friend about the burned harbor log.",
+        "suspect_id": "victor"
+      },
+      {
+        "id": "m9_compass",
+        "label": "Scorched Brass Compass",
+        "kind": "clue",
+        "rect_pct": {
+          "left": 16,
+          "top": 56,
+          "width": 16,
+          "height": 18
+        },
+        "text": "Points west toward Blackwood Cove, engraved 'S.S. Horizon.'",
+        "clue_id": "clue_horizon_compass",
+        "clue_title": "Horizon Escape Compass",
+        "clue_description": "Carried on the skiff that saved Alexander from the 1998 storm.",
+        "is_critical": false
+      },
+      {
+        "id": "m9_q0",
+        "label": "Tackle Shelf",
+        "kind": "question",
+        "rect_pct": {
+          "left": 4,
+          "top": 20,
+          "width": 15,
+          "height": 50
+        },
+        "text": "Spots a classic Python mutable-default bug!",
+        "q_index": 0
+      },
+      {
+        "id": "m9_q1",
+        "label": "Rowing Oars",
+        "kind": "question",
+        "rect_pct": {
+          "left": 20,
+          "top": 20,
+          "width": 16,
+          "height": 30
+        },
+        "text": "Calculate the rescue boat's still-water speed.",
+        "q_index": 1
+      },
+      {
+        "id": "m9_q2",
+        "label": "Harbor Window",
+        "kind": "question",
+        "rect_pct": {
+          "left": 62,
+          "top": 20,
+          "width": 16,
+          "height": 28
+        },
+        "text": "A quiet word describes Victor's 28-year silence.",
+        "q_index": 2
+      },
+      {
+        "id": "m9_q3",
+        "label": "Netting Rack",
+        "kind": "question",
+        "rect_pct": {
+          "left": 62,
+          "top": 52,
+          "width": 14,
+          "height": 22
+        },
+        "text": "Find GCD(24, 36) stamped on the float weights.",
+        "q_index": 3
+      },
+      {
+        "id": "m9_q4",
+        "label": "Captain's Locker",
+        "kind": "question",
+        "rect_pct": {
+          "left": 78,
+          "top": 18,
+          "width": 14,
+          "height": 24
+        },
+        "text": "Pick the O(1) lookup data structure.",
+        "q_index": 4
+      },
+      {
+        "id": "m9_safe",
+        "label": "Victor's Sea Chest",
+        "kind": "safe",
+        "rect_pct": {
+          "left": 79,
+          "top": 46,
+          "width": 18,
+          "height": 32
+        },
+        "text": "Enter the 5-letter word defining Victor's oath."
+      }
+    ],
+    "questions": [
+      {
+        "id": "r09_py",
+        "subject": "Python & Programming",
+        "format": "find_error",
+        "difficulty": 3,
+        "letter": "L",
+        "prompt": "What bug lurks in `def add_item(item, bag=[]):`?",
+        "payload": {
+          "code": "1: def add_item(item, bag=[]):\n2:     bag.append(item)\n3:     return bag",
+          "options": [
+            "Syntax error",
+            "Mutable default shared across calls",
+            "Missing return",
+            "No bug"
+          ],
+          "answer": "Mutable default shared across calls"
+        },
+        "hint": "Defaults are evaluated once at function definition.",
+        "explanation": "Use `bag=None` instead of `bag=[]`.",
+        "letter_index": 0
+      },
+      {
+        "id": "r09_lr",
+        "subject": "Logical Reasoning & Aptitude",
+        "format": "short_answer",
+        "difficulty": 3,
+        "letter": "O",
+        "prompt": "A boat sails 24 km upstream in 4h and 24 km downstream in 2h. Still-water speed (km/h)?",
+        "payload": {
+          "answer": "9"
+        },
+        "hint": "Average upstream (6) and downstream (12).",
+        "explanation": "(6 + 12) / 2 = 9 km/h.",
+        "letter_index": 1
+      },
+      {
+        "id": "r09_en",
+        "subject": "English Grammar & Vocabulary",
+        "format": "mcq",
+        "difficulty": 3,
+        "letter": "Y",
+        "prompt": "Which word describes someone who speaks little and guards secrets?",
+        "payload": {
+          "options": [
+            "Reticent",
+            "Garrulous",
+            "Flamboyant",
+            "Talkative"
+          ],
+          "answer": "Reticent"
+        },
+        "hint": "Describes Victor Hale perfectly.",
+        "explanation": "'Reticent' means reserved and silent.",
+        "letter_index": 2
+      },
+      {
+        "id": "r09_ma",
+        "subject": "Mathematics",
+        "format": "short_answer",
+        "difficulty": 3,
+        "letter": "A",
+        "prompt": "What is the Greatest Common Divisor (GCD) of 24 and 36?",
+        "payload": {
+          "answer": "12"
+        },
+        "hint": "Largest integer dividing both cleanly.",
+        "explanation": "GCD(24, 36) = 12.",
+        "letter_index": 3
+      },
+      {
+        "id": "r09_cs",
+        "subject": "Computer Science & GK",
+        "format": "mcq",
+        "difficulty": 3,
+        "letter": "L",
+        "prompt": "Which structure offers average O(1) lookup by key?",
+        "payload": {
+          "options": [
+            "Linked List",
+            "Hash Map (dict)",
+            "Queue",
+            "Stack"
+          ],
+          "answer": "Hash Map (dict)"
+        },
+        "hint": "Python's `dict` uses this.",
+        "explanation": "Hash maps compute bucket indexes in O(1) average time.",
+        "letter_index": 4
+      }
+    ]
+  },
+  {
+    "level_id": 10,
+    "chapter_id": 4,
+    "chapter_title": "The Hidden Island",
+    "title": "The Wrecked Dock",
+    "password": "SHOAL",
+    "safe_title": "Copper Supply Case",
+    "intro_text": "Turquoise surf laps splintered pilings beneath a stormy cliff. A crate marked 'BLACKWOOD 1998' lies half-buried in gravel.",
+    "objective_text": "Inspect the sabotaged rope, solve 5 island clues, and unlock the waterproof Copper Supply Case.",
+    "completion_text": "Dry flares and a crawlspace key guide you straight up to Blackwood Lighthouse!",
+    "suspect_id": null,
+    "is_finale": false,
+    "background_url": "/static/art/rooms/room_10.png",
+    "fallback_bg_url": "/assets/backgrounds/room_10.png",
+    "objects": [
+      {
+        "id": "m10_rope",
+        "label": "Cut Mooring Rope",
+        "kind": "clue",
+        "rect_pct": {
+          "left": 16,
+          "top": 56,
+          "width": 18,
+          "height": 18
+        },
+        "text": "A razor-clean knife cut \u2014 NOT storm fraying! Clear sabotage.",
+        "clue_id": "clue_cut_rope",
+        "clue_title": "Sabotaged Mooring Line",
+        "clue_description": "Proves the 1998 boat line was deliberately sliced before launch.",
+        "is_critical": true
+      },
+      {
+        "id": "m10_lever",
+        "label": "Brass Lantern Handle",
+        "kind": "item",
+        "rect_pct": {
+          "left": 38,
+          "top": 62,
+          "width": 12,
+          "height": 15
+        },
+        "text": "Fits the hidden service hatch beneath the lighthouse lens.",
+        "item_id": "item_lantern_lever",
+        "item_name": "Lantern Hatch Lever",
+        "item_description": "Opens the hidden hatch inside Blackwood Lighthouse."
+      },
+      {
+        "id": "m10_q0",
+        "label": "Splintered Piling",
+        "kind": "question",
+        "rect_pct": {
+          "left": 4,
+          "top": 22,
+          "width": 16,
+          "height": 48
+        },
+        "text": "A waterproof slate holds a Python sorting task.",
+        "q_index": 0
+      },
+      {
+        "id": "m10_q1",
+        "label": "Shipwreck Crate",
+        "kind": "question",
+        "rect_pct": {
+          "left": 22,
+          "top": 24,
+          "width": 18,
+          "height": 28
+        },
+        "text": "Counting permutations unlocks a brass tag.",
+        "q_index": 1
+      },
+      {
+        "id": "m10_q2",
+        "label": "Tide Marker",
+        "kind": "question",
+        "rect_pct": {
+          "left": 46,
+          "top": 18,
+          "width": 15,
+          "height": 28
+        },
+        "text": "Pick the synonym describing jagged cove rocks.",
+        "q_index": 2
+      },
+      {
+        "id": "m10_q3",
+        "label": "Iron Buoy",
+        "kind": "question",
+        "rect_pct": {
+          "left": 62,
+          "top": 50,
+          "width": 14,
+          "height": 24
+        },
+        "text": "Find the circumference of the iron buoy ring.",
+        "q_index": 3
+      },
+      {
+        "id": "m10_q4",
+        "label": "Cargo Manifest",
+        "kind": "question",
+        "rect_pct": {
+          "left": 64,
+          "top": 20,
+          "width": 16,
+          "height": 26
+        },
+        "text": "Recall the all-or-nothing ACID property.",
+        "q_index": 4
+      },
+      {
+        "id": "m10_safe",
+        "label": "Copper Supply Case",
+        "kind": "safe",
+        "rect_pct": {
+          "left": 79,
+          "top": 44,
+          "width": 18,
+          "height": 34
+        },
+        "text": "Enter the 5-letter coastal word to break the seal."
+      }
+    ],
+    "questions": [
+      {
+        "id": "r10_py",
+        "subject": "Python & Programming",
+        "format": "code_write",
+        "difficulty": 4,
+        "letter": "S",
+        "prompt": "Write `second_largest(nums)` returning the second largest UNIQUE integer.",
+        "payload": {
+          "starter_code": "def second_largest(nums):\n    pass\n",
+          "test_cases": [
+            {
+              "call": "second_largest([3, 1, 4, 4, 2])",
+              "expected": 3
+            },
+            {
+              "call": "second_largest([10, 20])",
+              "expected": 10
+            }
+          ]
+        },
+        "hint": "Use `sorted(set(nums))[-2]`.",
+        "explanation": "Deduplicating with `set` solves duplicate edge cases.",
+        "letter_index": 0
+      },
+      {
+        "id": "r10_lr",
+        "subject": "Logical Reasoning & Aptitude",
+        "format": "short_answer",
+        "difficulty": 4,
+        "letter": "H",
+        "prompt": "How many 2-letter codes can be made from A, B, C, D without repetition?",
+        "payload": {
+          "answer": "12"
+        },
+        "hint": "4 choices \u00d7 3 choices.",
+        "explanation": "P(4, 2) = 4 \u00d7 3 = 12.",
+        "letter_index": 1
+      },
+      {
+        "id": "r10_en",
+        "subject": "English Grammar & Vocabulary",
+        "format": "mcq",
+        "difficulty": 4,
+        "letter": "O",
+        "prompt": "Choose the synonym for 'treacherous' (describing the cove rocks):",
+        "payload": {
+          "options": [
+            "Safe",
+            "Hazardous",
+            "Gentle",
+            "Calm"
+          ],
+          "answer": "Hazardous"
+        },
+        "hint": "Think dangerous and unpredictable.",
+        "explanation": "'Treacherous' means full of hidden dangers.",
+        "letter_index": 2
+      },
+      {
+        "id": "r10_ma",
+        "subject": "Mathematics",
+        "format": "short_answer",
+        "difficulty": 4,
+        "letter": "A",
+        "prompt": "If a circle has radius 7 (use \u03c0 \u2248 22/7), what is its circumference?",
+        "payload": {
+          "answer": "44"
+        },
+        "hint": "C = 2 \u00d7 \u03c0 \u00d7 r.",
+        "explanation": "2 \u00d7 (22/7) \u00d7 7 = 44.",
+        "letter_index": 3
+      },
+      {
+        "id": "r10_cs",
+        "subject": "Computer Science & GK",
+        "format": "mcq",
+        "difficulty": 4,
+        "letter": "L",
+        "prompt": "Which ACID property guarantees all-or-nothing database transactions?",
+        "payload": {
+          "options": [
+            "Atomicity",
+            "Isolation",
+            "Durability",
+            "Latency"
+          ],
+          "answer": "Atomicity"
+        },
+        "hint": "Like an indivisible atom.",
+        "explanation": "Atomicity ensures partial saves roll back completely.",
+        "letter_index": 4
+      }
+    ]
+  },
+  {
+    "level_id": 11,
+    "chapter_id": 4,
+    "chapter_title": "The Hidden Island",
+    "title": "The Broken Lantern Room",
+    "password": "FLARE",
+    "safe_title": "Signal Junction Box",
+    "intro_text": "Moonlight shatters across cracked glass prisms. Beneath the dead beacon lies a deliberately severed cable \u2014 and a 2023 note!",
+    "objective_text": "Collect both critical clues, solve 5 beacon puzzles, and unlock the Signal Junction Box.",
+    "completion_text": "A secret stone stairwell descends beneath the lighthouse floor into the Sea Cave!",
+    "suspect_id": null,
+    "is_finale": false,
+    "background_url": "/static/art/rooms/room_11.png",
+    "fallback_bg_url": "/assets/backgrounds/room_11.png",
+    "objects": [
+      {
+        "id": "m11_cable",
+        "label": "Severed Beacon Cable",
+        "kind": "clue",
+        "rect_pct": {
+          "left": 16,
+          "top": 52,
+          "width": 17,
+          "height": 20
+        },
+        "text": "Cleanly clipped with mainland pliers \u2014 matching the 21:40 sabotage telegram!",
+        "clue_id": "clue_cut_cable",
+        "clue_title": "Severed Beacon Wiring",
+        "clue_description": "Matches the 21:40 sabotage telegram sent the night of the storm.",
+        "is_critical": true
+      },
+      {
+        "id": "m11_note",
+        "label": "2023 Caretaker Note",
+        "kind": "clue",
+        "rect_pct": {
+          "left": 40,
+          "top": 56,
+          "width": 16,
+          "height": 18
+        },
+        "text": "Dated 2023: 'The tide finally rests. Tell Eleanor I am sorry.'",
+        "clue_id": "clue_note_2023",
+        "clue_title": "Alexander's 2023 Note",
+        "clue_description": "Proof Alexander survived 1998 and lived peacefully until 2023.",
+        "is_critical": true
+      },
+      {
+        "id": "m11_q0",
+        "label": "Fresnel Glass Prism",
+        "kind": "question",
+        "rect_pct": {
+          "left": 4,
+          "top": 18,
+          "width": 16,
+          "height": 48
+        },
+        "text": "A scratched Python try/finally riddle.",
+        "q_index": 0
+      },
+      {
+        "id": "m11_q1",
+        "label": "Signal Bell",
+        "kind": "question",
+        "rect_pct": {
+          "left": 24,
+          "top": 18,
+          "width": 16,
+          "height": 28
+        },
+        "text": "Compute LCM(6, 8) for the synchronized flash.",
+        "q_index": 1
+      },
+      {
+        "id": "m11_q2",
+        "label": "Maintenance Log",
+        "kind": "question",
+        "rect_pct": {
+          "left": 46,
+          "top": 18,
+          "width": 16,
+          "height": 28
+        },
+        "text": "Pick the antonym of 'ephemeral'.",
+        "q_index": 2
+      },
+      {
+        "id": "m11_q3",
+        "label": "Power Dial",
+        "kind": "question",
+        "rect_pct": {
+          "left": 64,
+          "top": 22,
+          "width": 14,
+          "height": 24
+        },
+        "text": "Sum integers 1 through 10.",
+        "q_index": 3
+      },
+      {
+        "id": "m11_q4",
+        "label": "Telegraph Panel",
+        "kind": "question",
+        "rect_pct": {
+          "left": 62,
+          "top": 50,
+          "width": 15,
+          "height": 22
+        },
+        "text": "Explain why raw SQL string concat is dangerous.",
+        "q_index": 4
+      },
+      {
+        "id": "m11_safe",
+        "label": "Signal Junction Box",
+        "kind": "safe",
+        "rect_pct": {
+          "left": 79,
+          "top": 42,
+          "width": 18,
+          "height": 34
+        },
+        "text": "Enter the 5-letter rescue beacon word."
+      }
+    ],
+    "questions": [
+      {
+        "id": "r11_py",
+        "subject": "Python & Programming",
+        "format": "predict_output",
+        "difficulty": 4,
+        "letter": "F",
+        "prompt": "What does this `try / finally` print?",
+        "payload": {
+          "code": "def f():\n    try:\n        return 'A'\n    finally:\n        return 'B'\nprint(f())",
+          "options": [
+            "A",
+            "B",
+            "AB",
+            "None"
+          ],
+          "answer": "B"
+        },
+        "hint": "`finally` always runs before leaving the function.",
+        "explanation": "`return 'B'` overrides `return 'A'`.",
+        "letter_index": 0
+      },
+      {
+        "id": "r11_lr",
+        "subject": "Logical Reasoning & Aptitude",
+        "format": "short_answer",
+        "difficulty": 4,
+        "letter": "L",
+        "prompt": "A lighthouse flashes every 6s and a bell tolls every 8s. Next time both fire together (sec)?",
+        "payload": {
+          "answer": "24"
+        },
+        "hint": "Find LCM(6, 8).",
+        "explanation": "LCM(6, 8) = 24 seconds.",
+        "letter_index": 1
+      },
+      {
+        "id": "r11_en",
+        "subject": "English Grammar & Vocabulary",
+        "format": "mcq",
+        "difficulty": 4,
+        "letter": "A",
+        "prompt": "Pick the antonym of 'ephemeral':",
+        "payload": {
+          "options": [
+            "Brief",
+            "Permanent",
+            "Fragile",
+            "Fleeting"
+          ],
+          "answer": "Permanent"
+        },
+        "hint": "'Ephemeral' means lasting a very short time.",
+        "explanation": "'Permanent' is its opposite.",
+        "letter_index": 2
+      },
+      {
+        "id": "r11_ma",
+        "subject": "Mathematics",
+        "format": "short_answer",
+        "difficulty": 4,
+        "letter": "R",
+        "prompt": "What is 1 + 2 + 3 + ... + 10?",
+        "payload": {
+          "answer": "55"
+        },
+        "hint": "Use n(n+1)/2.",
+        "explanation": "10 \u00d7 11 / 2 = 55.",
+        "letter_index": 3
+      },
+      {
+        "id": "r11_cs",
+        "subject": "Computer Science & GK",
+        "format": "mcq",
+        "difficulty": 4,
+        "letter": "E",
+        "prompt": "Why should user input NEVER be concatenated straight into SQL queries?",
+        "payload": {
+          "options": [
+            "Slower fonts",
+            "SQL injection risk",
+            "Uppercase bug",
+            "Blocks SELECT"
+          ],
+          "answer": "SQL injection risk"
+        },
+        "hint": "Always use parameterized `?` placeholders.",
+        "explanation": "Parameterization separates SQL logic from data.",
+        "letter_index": 4
+      }
+    ]
+  },
+  {
+    "level_id": 12,
+    "chapter_id": 4,
+    "chapter_title": "The Hidden Island",
+    "title": "The Sea Cave",
+    "password": "TIDES",
+    "safe_title": "Tide Gate Mechanism",
+    "intro_text": "Turquoise light ripples across an underground pool beneath the cliffs. A massive bronze door guards Chapter 5.",
+    "objective_text": "Examine the royal motto, solve 5 sea-cave locks, and unlock the Tide Gate Mechanism.",
+    "completion_text": "Chapter 4 complete! The ancient bronze door grinds open into Alexander's Exile Study!",
+    "suspect_id": null,
+    "is_finale": false,
+    "background_url": "/static/art/rooms/room_12.png",
+    "fallback_bg_url": "/assets/backgrounds/room_12.png",
+    "objects": [
+      {
+        "id": "m12_crest",
+        "label": "Royal Seal Engraving",
+        "kind": "clue",
+        "rect_pct": {
+          "left": 16,
+          "top": 48,
+          "width": 18,
+          "height": 22
+        },
+        "text": "Motto: 'Truth and Crown Travel Together.'",
+        "clue_id": "clue_royal_motto",
+        "clue_title": "Motto of the Heart",
+        "clue_description": "Confirms the reliquary pairs treasure with the royal archive ledger.",
+        "is_critical": false
+      },
+      {
+        "id": "m12_q0",
+        "label": "Carved Step",
+        "kind": "question",
+        "rect_pct": {
+          "left": 4,
+          "top": 20,
+          "width": 16,
+          "height": 48
+        },
+        "text": "Python list-aliasing puzzle!",
+        "q_index": 0
+      },
+      {
+        "id": "m12_q1",
+        "label": "Stone Compass Rose",
+        "kind": "question",
+        "rect_pct": {
+          "left": 24,
+          "top": 20,
+          "width": 16,
+          "height": 26
+        },
+        "text": "Rotate the cardinal directions 90\u00b0 clockwise.",
+        "q_index": 1
+      },
+      {
+        "id": "m12_q2",
+        "label": "Cave Arch",
+        "kind": "question",
+        "rect_pct": {
+          "left": 46,
+          "top": 18,
+          "width": 16,
+          "height": 26
+        },
+        "text": "Choose the meaning of 'resilient'.",
+        "q_index": 2
+      },
+      {
+        "id": "m12_q3",
+        "label": "Echo Pool Pillar",
+        "kind": "question",
+        "rect_pct": {
+          "left": 64,
+          "top": 20,
+          "width": 14,
+          "height": 28
+        },
+        "text": "Compute 12\u00b2 - 10\u00b2.",
+        "q_index": 3
+      },
+      {
+        "id": "m12_q4",
+        "label": "Bronze Counterweight",
+        "kind": "question",
+        "rect_pct": {
+          "left": 60,
+          "top": 52,
+          "width": 16,
+          "height": 24
+        },
+        "text": "Recall Merge Sort's worst-case time complexity.",
+        "q_index": 4
+      },
+      {
+        "id": "m12_safe",
+        "label": "Tide Gate Mechanism",
+        "kind": "safe",
+        "rect_pct": {
+          "left": 79,
+          "top": 40,
+          "width": 18,
+          "height": 38
+        },
+        "text": "Enter the 5-letter ocean word to open the final chapter."
+      }
+    ],
+    "questions": [
+      {
+        "id": "r12_py",
+        "subject": "Python & Programming",
+        "format": "predict_output",
+        "difficulty": 4,
+        "letter": "T",
+        "prompt": "What does `len(a)` print?",
+        "payload": {
+          "code": "a = [1, 2]\nb = a\nb.append(3)\nprint(len(a))",
+          "options": [
+            "1",
+            "2",
+            "3",
+            "Error"
+          ],
+          "answer": "3"
+        },
+        "hint": "`b = a` copies the list reference, not its elements.",
+        "explanation": "Mutating `b` mutates `a` too -> 3.",
+        "letter_index": 0
+      },
+      {
+        "id": "r12_lr",
+        "subject": "Logical Reasoning & Aptitude",
+        "format": "mcq",
+        "difficulty": 4,
+        "letter": "I",
+        "prompt": "If North becomes East, what does West become?",
+        "payload": {
+          "options": [
+            "South",
+            "North",
+            "East",
+            "West"
+          ],
+          "answer": "North"
+        },
+        "hint": "Rotating clockwise by 90\u00b0.",
+        "explanation": "West rotated 90\u00b0 clockwise becomes North.",
+        "letter_index": 1
+      },
+      {
+        "id": "r12_en",
+        "subject": "English Grammar & Vocabulary",
+        "format": "mcq",
+        "difficulty": 4,
+        "letter": "D",
+        "prompt": "Choose the best meaning of 'resilient':",
+        "payload": {
+          "options": [
+            "Fragile",
+            "Able to recover quickly",
+            "Lazy",
+            "Rigid"
+          ],
+          "answer": "Able to recover quickly"
+        },
+        "hint": "Waves batter the sea cave, yet it endures.",
+        "explanation": "'Resilient' means able to bounce back.",
+        "letter_index": 2
+      },
+      {
+        "id": "r12_ma",
+        "subject": "Mathematics",
+        "format": "short_answer",
+        "difficulty": 4,
+        "letter": "E",
+        "prompt": "What is 12\u00b2 - 10\u00b2?",
+        "payload": {
+          "answer": "44"
+        },
+        "hint": "144 - 100.",
+        "explanation": "Difference of squares: (12-10)(12+10) = 2\u00d722 = 44.",
+        "letter_index": 3
+      },
+      {
+        "id": "r12_cs",
+        "subject": "Computer Science & GK",
+        "format": "mcq",
+        "difficulty": 4,
+        "letter": "S",
+        "prompt": "What is Merge Sort's worst-case time complexity?",
+        "payload": {
+          "options": [
+            "O(n)",
+            "O(n log n)",
+            "O(n^2)",
+            "O(log n)"
+          ],
+          "answer": "O(n log n)"
+        },
+        "hint": "Always divides evenly and merges linearly.",
+        "explanation": "Guaranteed O(n log n) performance.",
+        "letter_index": 4
+      }
+    ]
+  },
+  {
+    "level_id": 13,
+    "chapter_id": 5,
+    "chapter_title": "The Final Revelation",
+    "title": "The Exile's Study",
+    "password": "EXILE",
+    "safe_title": "Exile's Cipher Desk",
+    "intro_text": "Dry stone shelves preserve twenty-five years of quiet journals. Here Alexander waited safely for a worthy investigator.",
+    "objective_text": "Read Alexander's 2023 confession, collect 5 final letters, and unlock the Cipher Desk.",
+    "completion_text": "You recover the Sapphire Seal Half Key and descend toward the Sunken Ledger Room!",
+    "suspect_id": null,
+    "is_finale": false,
+    "background_url": "/static/art/rooms/room_13.png",
+    "fallback_bg_url": "/assets/backgrounds/room_13.png",
+    "objects": [
+      {
+        "id": "m13_confession",
+        "label": "Alexander's Final Confession",
+        "kind": "clue",
+        "rect_pct": {
+          "left": 16,
+          "top": 52,
+          "width": 18,
+          "height": 22
+        },
+        "text": "Signed 2023: 'Richard sold our route. Victor saved my life. Eleanor held my truth.'",
+        "clue_id": "clue_final_confession",
+        "clue_title": "Alexander's 2023 Confession",
+        "clue_description": "Conclusive proof naming Richard Vance, clearing Victor Hale, and thanking Eleanor.",
+        "is_critical": true
+      },
+      {
+        "id": "m13_key",
+        "label": "Sapphire Seal Half Key",
+        "kind": "item",
+        "rect_pct": {
+          "left": 38,
+          "top": 60,
+          "width": 13,
+          "height": 16
+        },
+        "text": "Half of the interlocking key to the Heart of the Kingdom.",
+        "item_id": "item_seal_half",
+        "item_name": "Sapphire Seal Key",
+        "item_description": "Unlocks the royal pedestal in Level 15."
+      },
+      {
+        "id": "m13_q0",
+        "label": "Journal Shelf",
+        "kind": "question",
+        "rect_pct": {
+          "left": 4,
+          "top": 18,
+          "width": 16,
+          "height": 50
+        },
+        "text": "Write `flatten_once(matrix)` in Python.",
+        "q_index": 0
+      },
+      {
+        "id": "m13_q1",
+        "label": "Wax Seal Table",
+        "kind": "question",
+        "rect_pct": {
+          "left": 22,
+          "top": 20,
+          "width": 16,
+          "height": 26
+        },
+        "text": "Five people shake hands once each. How many total?",
+        "q_index": 1
+      },
+      {
+        "id": "m13_q2",
+        "label": "Lantern Alcove",
+        "kind": "question",
+        "rect_pct": {
+          "left": 46,
+          "top": 18,
+          "width": 16,
+          "height": 26
+        },
+        "text": "Which word means banished from one's homeland?",
+        "q_index": 2
+      },
+      {
+        "id": "m13_q3",
+        "label": "Calendar Wall",
+        "kind": "question",
+        "rect_pct": {
+          "left": 64,
+          "top": 20,
+          "width": 14,
+          "height": 26
+        },
+        "text": "Find the 8th Fibonacci number.",
+        "q_index": 3
+      },
+      {
+        "id": "m13_q4",
+        "label": "Tree Diagram",
+        "kind": "question",
+        "rect_pct": {
+          "left": 62,
+          "top": 50,
+          "width": 15,
+          "height": 24
+        },
+        "text": "Pick the BST traversal giving sorted order.",
+        "q_index": 4
+      },
+      {
+        "id": "m13_safe",
+        "label": "Exile's Cipher Desk",
+        "kind": "safe",
+        "rect_pct": {
+          "left": 79,
+          "top": 42,
+          "width": 18,
+          "height": 34
+        },
+        "text": "Enter the 5-letter word describing Alexander's 25 years."
+      }
+    ],
+    "questions": [
+      {
+        "id": "r13_py",
+        "subject": "Python & Programming",
+        "format": "code_write",
+        "difficulty": 5,
+        "letter": "E",
+        "prompt": "Write `flatten_once(matrix)` flattening `[[1, 2], [3]]` to `[1, 2, 3]`.",
+        "payload": {
+          "starter_code": "def flatten_once(matrix):\n    pass\n",
+          "test_cases": [
+            {
+              "call": "flatten_once([[1, 2], [3, 4]])",
+              "expected": [
+                1,
+                2,
+                3,
+                4
+              ]
+            },
+            {
+              "call": "flatten_once([[], [7]])",
+              "expected": [
+                7
+              ]
+            }
+          ]
+        },
+        "hint": "Use `[x for row in matrix for x in row]`.",
+        "explanation": "Nested list comprehension runs in O(N).",
+        "letter_index": 0
+      },
+      {
+        "id": "r13_lr",
+        "subject": "Logical Reasoning & Aptitude",
+        "format": "short_answer",
+        "difficulty": 5,
+        "letter": "X",
+        "prompt": "In a room of 5 people, each shakes hands once with everyone else. Total handshakes?",
+        "payload": {
+          "answer": "10"
+        },
+        "hint": "Formula: n(n-1)/2.",
+        "explanation": "5 \u00d7 4 / 2 = 10 handshakes.",
+        "letter_index": 1
+      },
+      {
+        "id": "r13_en",
+        "subject": "English Grammar & Vocabulary",
+        "format": "mcq",
+        "difficulty": 5,
+        "letter": "I",
+        "prompt": "Pick the word meaning 'banished away from one's homeland':",
+        "payload": {
+          "options": [
+            "Exile",
+            "Ambassador",
+            "Merchant",
+            "Curator"
+          ],
+          "answer": "Exile"
+        },
+        "hint": "Alexander lived quietly away from Blackwood Manor.",
+        "explanation": "'Exile' describes living away in banishment.",
+        "letter_index": 2
+      },
+      {
+        "id": "r13_ma",
+        "subject": "Mathematics",
+        "format": "short_answer",
+        "difficulty": 5,
+        "letter": "L",
+        "prompt": "What is the 8th Fibonacci number (starting 1, 1, 2, 3, 5, 8...)?",
+        "payload": {
+          "answer": "21"
+        },
+        "hint": "6th=8, 7th=13, 8th=?",
+        "explanation": "13 + 8 = 21.",
+        "letter_index": 3
+      },
+      {
+        "id": "r13_cs",
+        "subject": "Computer Science & GK",
+        "format": "mcq",
+        "difficulty": 5,
+        "letter": "E",
+        "prompt": "Which BST traversal visits keys in sorted ascending order?",
+        "payload": {
+          "options": [
+            "Pre-order",
+            "In-order",
+            "Post-order",
+            "Level-order"
+          ],
+          "answer": "In-order"
+        },
+        "hint": "Left \u2192 Node \u2192 Right.",
+        "explanation": "In-order traversal yields sorted BST values.",
+        "letter_index": 4
+      }
+    ]
+  },
+  {
+    "level_id": 14,
+    "chapter_id": 5,
+    "chapter_title": "The Final Revelation",
+    "title": "The Sunken Ledger Room",
+    "password": "CROWN",
+    "safe_title": "Tribunal Lockbox",
+    "intro_text": "Golden mosaics shimmer beneath marble pillars. The ancient Maritime Ledger glows behind reinforced glass.",
+    "objective_text": "Authenticate the Maritime Ledger, solve 5 tribute locks, and open the Tribunal Lockbox.",
+    "completion_text": "Only the final chamber remains \u2014 the Heart of the Kingdom awaits!",
+    "suspect_id": null,
+    "is_finale": false,
+    "background_url": "/static/art/rooms/room_14.png",
+    "fallback_bg_url": "/assets/backgrounds/room_14.png",
+    "objects": [
+      {
+        "id": "m14_ledger",
+        "label": "Ancient Maritime Ledger",
+        "kind": "clue",
+        "rect_pct": {
+          "left": 16,
+          "top": 50,
+          "width": 19,
+          "height": 22
+        },
+        "text": "Matches Alexander's coordinates \u2014 authenticating the entire royal archive!",
+        "clue_id": "clue_royal_ledger",
+        "clue_title": "The Sunken Maritime Ledger",
+        "clue_description": "Authenticates rightful stewardship of the coastal royal archive.",
+        "is_critical": true
+      },
+      {
+        "id": "m14_q0",
+        "label": "Mosaic Pillar",
+        "kind": "question",
+        "rect_pct": {
+          "left": 4,
+          "top": 18,
+          "width": 16,
+          "height": 50
+        },
+        "text": "Predict `sorted(['bb','a','ccc'], key=len)`.",
+        "q_index": 0
+      },
+      {
+        "id": "m14_q1",
+        "label": "Dice Scale",
+        "kind": "question",
+        "rect_pct": {
+          "left": 24,
+          "top": 20,
+          "width": 16,
+          "height": 26
+        },
+        "text": "Probability (%) of rolling 7 on two fair dice.",
+        "q_index": 1
+      },
+      {
+        "id": "m14_q2",
+        "label": "Glass Pedestal",
+        "kind": "question",
+        "rect_pct": {
+          "left": 46,
+          "top": 18,
+          "width": 16,
+          "height": 26
+        },
+        "text": "Word meaning verifying something as genuine.",
+        "q_index": 2
+      },
+      {
+        "id": "m14_q3",
+        "label": "Marble Cube",
+        "kind": "question",
+        "rect_pct": {
+          "left": 64,
+          "top": 20,
+          "width": 14,
+          "height": 26
+        },
+        "text": "How many faces does a cube have?",
+        "q_index": 3
+      },
+      {
+        "id": "m14_q4",
+        "label": "Engraved Tablet",
+        "kind": "question",
+        "rect_pct": {
+          "left": 62,
+          "top": 50,
+          "width": 15,
+          "height": 24
+        },
+        "text": "What does the 'S' in SOLID stand for?",
+        "q_index": 4
+      },
+      {
+        "id": "m14_safe",
+        "label": "Tribunal Lockbox",
+        "kind": "safe",
+        "rect_pct": {
+          "left": 79,
+          "top": 42,
+          "width": 18,
+          "height": 34
+        },
+        "text": "Enter the 5-letter royal password."
+      }
+    ],
+    "questions": [
+      {
+        "id": "r14_py",
+        "subject": "Python & Programming",
+        "format": "predict_output",
+        "difficulty": 5,
+        "letter": "C",
+        "prompt": "What does `sorted(['bb', 'a', 'ccc'], key=len)` print?",
+        "payload": {
+          "code": "print(sorted(['bb', 'a', 'ccc'], key=len))",
+          "options": [
+            "['a', 'bb', 'ccc']",
+            "['bb', 'a', 'ccc']",
+            "['ccc', 'bb', 'a']",
+            "Error"
+          ],
+          "answer": "['a', 'bb', 'ccc']"
+        },
+        "hint": "Sorts by string length ascending.",
+        "explanation": "Lengths 1, 2, 3 -> ['a', 'bb', 'ccc'].",
+        "letter_index": 0
+      },
+      {
+        "id": "r14_lr",
+        "subject": "Logical Reasoning & Aptitude",
+        "format": "short_answer",
+        "difficulty": 5,
+        "letter": "R",
+        "prompt": "Probability (whole %) of rolling sum 7 on two fair 6-sided dice (rounded)?",
+        "payload": {
+          "answer": "17"
+        },
+        "hint": "6 out of 36 outcomes equal 7.",
+        "explanation": "6/36 = 16.67% \u2248 17%.",
+        "letter_index": 1
+      },
+      {
+        "id": "r14_en",
+        "subject": "English Grammar & Vocabulary",
+        "format": "mcq",
+        "difficulty": 5,
+        "letter": "O",
+        "prompt": "Which word means 'proving something genuine beyond doubt'?",
+        "payload": {
+          "options": [
+            "Forge",
+            "Authenticate",
+            "Fabricate",
+            "Suppress"
+          ],
+          "answer": "Authenticate"
+        },
+        "hint": "The ledger authenticates the royal archive.",
+        "explanation": "'Authenticate' means verify as real.",
+        "letter_index": 2
+      },
+      {
+        "id": "r14_ma",
+        "subject": "Mathematics",
+        "format": "short_answer",
+        "difficulty": 5,
+        "letter": "W",
+        "prompt": "How many faces does a standard cube have?",
+        "payload": {
+          "answer": "6"
+        },
+        "hint": "Same as a standard die.",
+        "explanation": "A cube has 6 congruent square faces.",
+        "letter_index": 3
+      },
+      {
+        "id": "r14_cs",
+        "subject": "Computer Science & GK",
+        "format": "mcq",
+        "difficulty": 5,
+        "letter": "N",
+        "prompt": "In SOLID design principles, what does 'S' stand for?",
+        "payload": {
+          "options": [
+            "Static Typing",
+            "Single Responsibility",
+            "Secure Hash",
+            "Shared State"
+          ],
+          "answer": "Single Responsibility"
+        },
+        "hint": "Each module has one clear job.",
+        "explanation": "Single Responsibility keeps code cohesive and clean.",
+        "letter_index": 4
+      }
+    ]
+  },
+  {
+    "level_id": 15,
+    "chapter_id": 5,
+    "chapter_title": "The Final Revelation",
+    "title": "The Heart of the Kingdom",
+    "password": "HEART",
+    "safe_title": "The Heart Reliquary",
+    "intro_text": "Candlelight sparkles off the Sapphire Reliquary upon its obsidian pedestal. Name the true saboteur \u2014 then unlock the Heart!",
+    "objective_text": "Tap a suspect medallion to make your final accusation, collect all 5 letters, and manually unlock the Heart Reliquary!",
+    "completion_text": "Case closed! Your accusation, clues, and unlocked safes determine your ending.",
+    "suspect_id": null,
+    "is_finale": true,
+    "background_url": "/static/art/rooms/room_15.png",
+    "fallback_bg_url": "/assets/backgrounds/room_15.png",
+    "objects": [
+      {
+        "id": "m15_acc_richard",
+        "label": "Accuse Richard Vance",
+        "kind": "inspect",
+        "rect_pct": {
+          "left": 10,
+          "top": 58,
+          "width": 16,
+          "height": 18
+        },
+        "text": "You formally name Richard Vance as the 1998 saboteur.",
+        "decision_key": "final_accusation",
+        "decision_value": "richard"
+      },
+      {
+        "id": "m15_acc_eleanor",
+        "label": "Accuse Eleanor Ward",
+        "kind": "inspect",
+        "rect_pct": {
+          "left": 29,
+          "top": 58,
+          "width": 16,
+          "height": 18
+        },
+        "text": "You formally name Eleanor Ward as the conspirator.",
+        "decision_key": "final_accusation",
+        "decision_value": "eleanor"
+      },
+      {
+        "id": "m15_acc_victor",
+        "label": "Accuse Victor Hale",
+        "kind": "inspect",
+        "rect_pct": {
+          "left": 48,
+          "top": 58,
+          "width": 16,
+          "height": 18
+        },
+        "text": "You formally name Victor Hale as the traitor.",
+        "decision_key": "final_accusation",
+        "decision_value": "victor"
+      },
+      {
+        "id": "m15_q0",
+        "label": "Obsidian Pillar",
+        "kind": "question",
+        "rect_pct": {
+          "left": 4,
+          "top": 18,
+          "width": 15,
+          "height": 36
+        },
+        "text": "Write `is_anagram(a, b)` in Python.",
+        "q_index": 0
+      },
+      {
+        "id": "m15_q1",
+        "label": "Evidence Altar",
+        "kind": "question",
+        "rect_pct": {
+          "left": 22,
+          "top": 18,
+          "width": 16,
+          "height": 28
+        },
+        "text": "Final logical deduction: who betrayed Alexander?",
+        "q_index": 1
+      },
+      {
+        "id": "m15_q2",
+        "label": "Sapphire Arc",
+        "kind": "question",
+        "rect_pct": {
+          "left": 42,
+          "top": 18,
+          "width": 16,
+          "height": 26
+        },
+        "text": "Define 'revelation' in a mystery.",
+        "q_index": 2
+      },
+      {
+        "id": "m15_q3",
+        "label": "Golden Braziers",
+        "kind": "question",
+        "rect_pct": {
+          "left": 60,
+          "top": 18,
+          "width": 14,
+          "height": 28
+        },
+        "text": "Solve 5x + 10 = 60.",
+        "q_index": 3
+      },
+      {
+        "id": "m15_q4",
+        "label": "Cipher Wall",
+        "kind": "question",
+        "rect_pct": {
+          "left": 68,
+          "top": 52,
+          "width": 12,
+          "height": 24
+        },
+        "text": "Why avoid raw `exec()` on servers?",
+        "q_index": 4
+      },
+      {
+        "id": "m15_safe",
+        "label": "The Heart Reliquary",
+        "kind": "safe",
+        "rect_pct": {
+          "left": 78,
+          "top": 30,
+          "width": 19,
+          "height": 44
+        },
+        "text": "Enter the final 5-letter password to claim the Heart and reveal your ending!"
+      }
+    ],
+    "questions": [
+      {
+        "id": "r15_py",
+        "subject": "Python & Programming",
+        "format": "code_write",
+        "difficulty": 5,
+        "letter": "H",
+        "prompt": "Write `is_anagram(a, b)` returning True if `a` and `b` are anagrams (ignore case & spaces).",
+        "payload": {
+          "starter_code": "def is_anagram(a, b):\n    pass\n",
+          "test_cases": [
+            {
+              "call": "is_anagram('Listen', 'Silent')",
+              "expected": true
+            },
+            {
+              "call": "is_anagram('Map', 'Key')",
+              "expected": false
+            }
+          ]
+        },
+        "hint": "Compare `sorted(s.replace(' ', '').lower())`.",
+        "explanation": "Sorted normalized characters match iff anagrams.",
+        "letter_index": 0
+      },
+      {
+        "id": "r15_lr",
+        "subject": "Logical Reasoning & Aptitude",
+        "format": "mcq",
+        "difficulty": 5,
+        "letter": "E",
+        "prompt": "Final deduction: who sold the 1998 coordinates and sabotaged the beacon?",
+        "payload": {
+          "options": [
+            "Richard Vance",
+            "Victor Hale",
+            "Eleanor Ward",
+            "Alexander Blackwood"
+          ],
+          "answer": "Richard Vance"
+        },
+        "hint": "Combine the forged ledger, telegram, and 2023 confession.",
+        "explanation": "Richard Vance orchestrated the betrayal.",
+        "letter_index": 1
+      },
+      {
+        "id": "r15_en",
+        "subject": "English Grammar & Vocabulary",
+        "format": "mcq",
+        "difficulty": 5,
+        "letter": "A",
+        "prompt": "What does 'revelation' mean in a mystery story?",
+        "payload": {
+          "options": [
+            "A cover-up",
+            "A surprising truth uncovered",
+            "A mistake",
+            "An escape"
+          ],
+          "answer": "A surprising truth uncovered"
+        },
+        "hint": "Chapter 5: The Final Revelation.",
+        "explanation": "'Revelation' means making hidden truth known.",
+        "letter_index": 2
+      },
+      {
+        "id": "r15_ma",
+        "subject": "Mathematics",
+        "format": "short_answer",
+        "difficulty": 5,
+        "letter": "R",
+        "prompt": "Solve for x: 5x + 10 = 60.",
+        "payload": {
+          "answer": "10"
+        },
+        "hint": "Subtract 10, then divide by 5.",
+        "explanation": "5x = 50 \u2192 x = 10.",
+        "letter_index": 3
+      },
+      {
+        "id": "r15_cs",
+        "subject": "Computer Science & GK",
+        "format": "mcq",
+        "difficulty": 5,
+        "letter": "T",
+        "prompt": "Why must untrusted player Python code NEVER run via raw `exec()` in the main server?",
+        "payload": {
+          "options": [
+            "Runs too fast",
+            "Security risk: crashes or OS/file access",
+            "Disables CSS",
+            "Breaks JSON"
+          ],
+          "answer": "Security risk: crashes or OS/file access"
+        },
+        "hint": "Think infinite loops and `import os`.",
+        "explanation": "Always restrict via AST + isolated timeout runner.",
+        "letter_index": 4
+      }
+    ]
+  }
+]

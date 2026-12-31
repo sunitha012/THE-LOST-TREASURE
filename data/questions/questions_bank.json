@@ -1,0 +1,1672 @@
+[
+  {
+    "id": "q01_0",
+    "level_id": 1,
+    "slot_index": 0,
+    "category": "Mystery Clue",
+    "format": "mcq",
+    "difficulty": 1,
+    "is_story_fixed": true,
+    "prompt": "According to the wax-sealed letter found in the foyer, which year appears on the stamp?",
+    "payload": {
+      "options": [
+        "1996",
+        "1998",
+        "2004",
+        "2026"
+      ],
+      "answer": "1998",
+      "digit": "4"
+    },
+    "hint": "Re-read the Anonymous Letter clue in your Journal.",
+    "explanation": "The letter carries the stamp 1998-10-14 \u2014 four days before Alexander vanished."
+  },
+  {
+    "id": "q01_1",
+    "level_id": 1,
+    "slot_index": 1,
+    "category": "Logic & Math",
+    "format": "short_answer",
+    "difficulty": 1,
+    "is_story_fixed": false,
+    "prompt": "Find the next number in the brass console sequence: 2, 6, 12, 20, ?",
+    "payload": {
+      "answer": "30",
+      "digit": "3"
+    },
+    "hint": "Look at the gaps between consecutive terms: +4, +6, +8...",
+    "explanation": "The differences grow by 2 each step (+4, +6, +8, +10), so 20 + 10 = 30."
+  },
+  {
+    "id": "q01_2",
+    "level_id": 1,
+    "slot_index": 2,
+    "category": "Python",
+    "format": "predict_output",
+    "difficulty": 1,
+    "is_story_fixed": false,
+    "prompt": "Predict the output of this Python snippet:",
+    "payload": {
+      "code": "x = 5\ny = 3\nprint(x * 2 + y)",
+      "options": [
+        "11",
+        "13",
+        "16",
+        "10"
+      ],
+      "answer": "13",
+      "digit": "1"
+    },
+    "hint": "Multiplication happens before addition in Python.",
+    "explanation": "5 * 2 evaluates to 10, and 10 + 3 equals 13."
+  },
+  {
+    "id": "q01_3",
+    "level_id": 1,
+    "slot_index": 3,
+    "category": "English",
+    "format": "mcq",
+    "difficulty": 1,
+    "is_story_fixed": false,
+    "prompt": "Choose the synonym that best matches 'clandestine' (as used in detective notes):",
+    "payload": {
+      "options": [
+        "Public",
+        "Secretive",
+        "Careless",
+        "Noisy"
+      ],
+      "answer": "Secretive",
+      "digit": "7"
+    },
+    "hint": "Think about how hidden meetings are described.",
+    "explanation": "'Clandestine' means kept secret or done secretly, especially for hidden motives."
+  },
+  {
+    "id": "q01_4",
+    "level_id": 1,
+    "slot_index": 4,
+    "category": "Computer Science",
+    "format": "mcq",
+    "difficulty": 1,
+    "is_story_fixed": false,
+    "prompt": "Which data structure follows the LIFO (Last In, First Out) principle?",
+    "payload": {
+      "options": [
+        "Queue",
+        "Stack",
+        "Array",
+        "Hash Table"
+      ],
+      "answer": "Stack",
+      "digit": "9"
+    },
+    "hint": "Imagine a pile of diaries \u2014 you lift the top one first.",
+    "explanation": "A Stack pushes and pops from the top, so the last item added is the first removed."
+  },
+  {
+    "id": "q02_0",
+    "level_id": 2,
+    "slot_index": 0,
+    "category": "Mystery Clue",
+    "format": "mcq",
+    "difficulty": 1,
+    "is_story_fixed": true,
+    "prompt": "Which compass bearing is circled on Alexander's Torn Treasure Map?",
+    "payload": {
+      "options": [
+        "90\u00b0 East",
+        "180\u00b0 South",
+        "270\u00b0 West",
+        "360\u00b0 North"
+      ],
+      "answer": "270\u00b0 West",
+      "digit": "2"
+    },
+    "hint": "Inspect the Torn Treasure Map clue inside your Journal.",
+    "explanation": "Alexander circled Blackwood Cove at 270\u00b0 West of the mainland pier."
+  },
+  {
+    "id": "q02_1",
+    "level_id": 2,
+    "slot_index": 1,
+    "category": "Logic & Math",
+    "format": "mcq",
+    "difficulty": 1,
+    "is_story_fixed": false,
+    "prompt": "If 3 detectives examine 3 rooms in 3 minutes, how long do 9 detectives take for 9 rooms at the same pace?",
+    "payload": {
+      "options": [
+        "1 minute",
+        "3 minutes",
+        "9 minutes",
+        "27 minutes"
+      ],
+      "answer": "3 minutes",
+      "digit": "8"
+    },
+    "hint": "Each detective works on one room simultaneously.",
+    "explanation": "1 detective takes 3 minutes per room, so 9 detectives finish 9 rooms together in 3 minutes."
+  },
+  {
+    "id": "q02_2",
+    "level_id": 2,
+    "slot_index": 2,
+    "category": "Python",
+    "format": "code_write",
+    "difficulty": 1,
+    "is_story_fixed": false,
+    "prompt": "Write a function `double_num(n)` that returns twice the value of `n`.",
+    "payload": {
+      "starter_code": "def double_num(n):\n    # return double of n\n    pass\n",
+      "test_cases": [
+        {
+          "call": "double_num(4)",
+          "expected": 8
+        },
+        {
+          "call": "double_num(0)",
+          "expected": 0
+        },
+        {
+          "call": "double_num(-3)",
+          "expected": -6
+        }
+      ],
+      "digit": "5"
+    },
+    "hint": "Use the `return` keyword with `n * 2`.",
+    "explanation": "`def double_num(n): return n * 2` passes every positive, zero, and negative test."
+  },
+  {
+    "id": "q02_3",
+    "level_id": 2,
+    "slot_index": 3,
+    "category": "Python",
+    "format": "find_error",
+    "difficulty": 1,
+    "is_story_fixed": false,
+    "prompt": "Which line contains a syntax error in this snippet?",
+    "payload": {
+      "code": "1: items = ['map', 'diary', 'box']\n2: for item in items\n3:     print(item.upper())",
+      "options": [
+        "Line 1",
+        "Line 2",
+        "Line 3",
+        "No error"
+      ],
+      "answer": "Line 2",
+      "digit": "6"
+    },
+    "hint": "Check the punctuation at the end of the `for` header.",
+    "explanation": "Line 2 is missing the required colon `:` after `for item in items`."
+  },
+  {
+    "id": "q02_4",
+    "level_id": 2,
+    "slot_index": 4,
+    "category": "General Knowledge",
+    "format": "mcq",
+    "difficulty": 1,
+    "is_story_fixed": false,
+    "prompt": "How many bits make up 1 byte?",
+    "payload": {
+      "options": [
+        "4",
+        "8",
+        "16",
+        "32"
+      ],
+      "answer": "8",
+      "digit": "0"
+    },
+    "hint": "Standard ASCII characters fit in a single byte (0\u2013255).",
+    "explanation": "1 byte equals 8 bits, capable of representing 2^8 = 256 distinct values."
+  },
+  {
+    "id": "q03_0",
+    "level_id": 3,
+    "slot_index": 0,
+    "category": "Mystery Clue",
+    "format": "mcq",
+    "difficulty": 2,
+    "is_story_fixed": true,
+    "prompt": "Whose initials were engraved on the gold cufflink found near the vault grate?",
+    "payload": {
+      "options": [
+        "A.B.",
+        "E.W.",
+        "V.H.",
+        "R.V."
+      ],
+      "answer": "R.V.",
+      "digit": "7"
+    },
+    "hint": "Check the Muddy Footprint & Cufflink clue from the vault.",
+    "explanation": "The gold cufflink is engraved 'R.V.' \u2014 matching Richard Vance."
+  },
+  {
+    "id": "q03_1",
+    "level_id": 3,
+    "slot_index": 1,
+    "category": "Logic & Math",
+    "format": "short_answer",
+    "difficulty": 2,
+    "is_story_fixed": false,
+    "prompt": "A safe's 3-digit code sums to 12. The first digit is double the third, and the middle digit is 3. What is the first digit?",
+    "payload": {
+      "answer": "6",
+      "digit": "6"
+    },
+    "hint": "Let third = x, so 2x + 3 + x = 12.",
+    "explanation": "3x + 3 = 12 gives x = 3, so the first digit (2x) is 6 (code 6-3-3)."
+  },
+  {
+    "id": "q03_2",
+    "level_id": 3,
+    "slot_index": 2,
+    "category": "Python",
+    "format": "predict_output",
+    "difficulty": 2,
+    "is_story_fixed": false,
+    "prompt": "What does this Python list slicing print?",
+    "payload": {
+      "code": "nums = [10, 20, 30, 40, 50]\nprint(nums[1:4])",
+      "options": [
+        "[10, 20, 30]",
+        "[20, 30, 40]",
+        "[20, 30, 40, 50]",
+        "[10, 20, 30, 40]"
+      ],
+      "answer": "[20, 30, 40]",
+      "digit": "2"
+    },
+    "hint": "Remember start index is inclusive, stop index is exclusive.",
+    "explanation": "Indices 1, 2, and 3 contain 20, 30, and 40."
+  },
+  {
+    "id": "q03_3",
+    "level_id": 3,
+    "slot_index": 3,
+    "category": "SQL",
+    "format": "mcq",
+    "difficulty": 2,
+    "is_story_fixed": false,
+    "prompt": "Which SQL clause filters rows *before* grouping occurs?",
+    "payload": {
+      "options": [
+        "HAVING",
+        "WHERE",
+        "ORDER BY",
+        "DISTINCT"
+      ],
+      "answer": "WHERE",
+      "digit": "4"
+    },
+    "hint": "HAVING filters groups; the other filters individual rows.",
+    "explanation": "WHERE filters individual records prior to GROUP BY aggregation."
+  },
+  {
+    "id": "q03_4",
+    "level_id": 3,
+    "slot_index": 4,
+    "category": "English",
+    "format": "mcq",
+    "difficulty": 2,
+    "is_story_fixed": false,
+    "prompt": "Select the grammatically correct sentence:",
+    "payload": {
+      "options": [
+        "Neither of the clues were helpful.",
+        "Neither of the clues was helpful.",
+        "Neither of the clue were helpful.",
+        "Neither clues was helpful."
+      ],
+      "answer": "Neither of the clues was helpful.",
+      "digit": "1"
+    },
+    "hint": "'Neither' is grammatically singular when used with 'of the ...'.",
+    "explanation": "'Neither of the clues' takes the singular verb 'was'."
+  },
+  {
+    "id": "q04_0",
+    "level_id": 4,
+    "slot_index": 0,
+    "category": "Mystery Clue",
+    "format": "mcq",
+    "difficulty": 2,
+    "is_story_fixed": true,
+    "prompt": "To whom did the forged 1998 ledger secretly wire 40,000 coins?",
+    "payload": {
+      "options": [
+        "Royal Museum",
+        "Meridian Syndicate",
+        "Harbor Bank",
+        "Blackwood Trust"
+      ],
+      "answer": "Meridian Syndicate",
+      "digit": "5"
+    },
+    "hint": "Review the Forged Funding Ledger clue in your Journal.",
+    "explanation": "Richard Vance wired 40,000 to the 'Meridian Syndicate' in 1998."
+  },
+  {
+    "id": "q04_1",
+    "level_id": 4,
+    "slot_index": 1,
+    "category": "Logic & Math",
+    "format": "short_answer",
+    "difficulty": 2,
+    "is_story_fixed": false,
+    "prompt": "A 40,000 ledger balance shrinks by 25%. How many coins remain?",
+    "payload": {
+      "answer": "30000",
+      "digit": "3"
+    },
+    "hint": "25% is one quarter of 40,000.",
+    "explanation": "25% of 40,000 is 10,000, leaving 40,000 - 10,000 = 30,000."
+  },
+  {
+    "id": "q04_2",
+    "level_id": 4,
+    "slot_index": 2,
+    "category": "Python",
+    "format": "code_write",
+    "difficulty": 2,
+    "is_story_fixed": false,
+    "prompt": "Write a function `count_evens(nums)` returning how many even integers are in `nums`.",
+    "payload": {
+      "starter_code": "def count_evens(nums):\n    # return count of even numbers\n    pass\n",
+      "test_cases": [
+        {
+          "call": "count_evens([1, 2, 3, 4, 6])",
+          "expected": 3
+        },
+        {
+          "call": "count_evens([1, 3, 5])",
+          "expected": 0
+        },
+        {
+          "call": "count_evens([])",
+          "expected": 0
+        }
+      ],
+      "digit": "9"
+    },
+    "hint": "Check divisibility with `n % 2 == 0`.",
+    "explanation": "`return sum(1 for n in nums if n % 2 == 0)` handles empty lists and all integers cleanly."
+  },
+  {
+    "id": "q04_3",
+    "level_id": 4,
+    "slot_index": 3,
+    "category": "SQL",
+    "format": "sql_query",
+    "difficulty": 2,
+    "is_story_fixed": false,
+    "prompt": "Query all clue titles from `clues` where `is_critical = 1`, sorted alphabetically by `title`.",
+    "payload": {
+      "schema_sql": "CREATE TABLE clues (id INT, title TEXT, is_critical INT);INSERT INTO clues VALUES (1, 'Wax Seal', 1), (2, 'Torn Map', 0), (3, 'Audit Ledger', 1);",
+      "expected_rows": [
+        [
+          "Audit Ledger"
+        ],
+        [
+          "Wax Seal"
+        ]
+      ],
+      "starter_code": "SELECT title\nFROM clues\n",
+      "digit": "8"
+    },
+    "hint": "Use `WHERE is_critical = 1 ORDER BY title ASC`.",
+    "explanation": "Filtering `is_critical = 1` and ordering by `title` returns Audit Ledger, then Wax Seal."
+  },
+  {
+    "id": "q04_4",
+    "level_id": 4,
+    "slot_index": 4,
+    "category": "Computer Science",
+    "format": "mcq",
+    "difficulty": 2,
+    "is_story_fixed": false,
+    "prompt": "What is the time complexity of binary search on a sorted list of n items?",
+    "payload": {
+      "options": [
+        "O(1)",
+        "O(log n)",
+        "O(n)",
+        "O(n log n)"
+      ],
+      "answer": "O(log n)",
+      "digit": "2"
+    },
+    "hint": "Each step discards half of the remaining search range.",
+    "explanation": "Halving the search space each iteration yields logarithmic time: O(log n)."
+  },
+  {
+    "id": "q05_0",
+    "level_id": 5,
+    "slot_index": 0,
+    "category": "Mystery Clue",
+    "format": "mcq",
+    "difficulty": 2,
+    "is_story_fixed": true,
+    "prompt": "At what time did Skiff #7 depart according to the burned harbor log?",
+    "payload": {
+      "options": [
+        "21:40",
+        "22:00",
+        "23:15",
+        "00:30"
+      ],
+      "answer": "23:15",
+      "digit": "5"
+    },
+    "hint": "Check the Burned Harbor Log clue in your Journal.",
+    "explanation": "The kerosene-stained entry revealed Skiff #7 sailed west at 23:15."
+  },
+  {
+    "id": "q05_1",
+    "level_id": 5,
+    "slot_index": 1,
+    "category": "Logic & Math",
+    "format": "mcq",
+    "difficulty": 2,
+    "is_story_fixed": false,
+    "prompt": "If a ship departs at 23:15 and sails for 2 hours 35 minutes, when does it arrive?",
+    "payload": {
+      "options": [
+        "01:40",
+        "01:50",
+        "02:00",
+        "02:10"
+      ],
+      "answer": "01:50",
+      "digit": "1"
+    },
+    "hint": "Add 2 hours first (01:15), then 35 minutes.",
+    "explanation": "23:15 + 2h = 01:15; 01:15 + 35m = 01:50."
+  },
+  {
+    "id": "q05_2",
+    "level_id": 5,
+    "slot_index": 2,
+    "category": "Python",
+    "format": "predict_output",
+    "difficulty": 2,
+    "is_story_fixed": false,
+    "prompt": "Predict the output of this dictionary lookup:",
+    "payload": {
+      "code": "d = {'a': 1, 'b': 2}\nprint(d.get('c', 9) + d['b'])",
+      "options": [
+        "KeyError",
+        "2",
+        "11",
+        "10"
+      ],
+      "answer": "11",
+      "digit": "6"
+    },
+    "hint": "`.get(key, default)` avoids KeyError when a key is missing.",
+    "explanation": "`d.get('c', 9)` returns 9, and `d['b']` is 2, giving 11."
+  },
+  {
+    "id": "q05_3",
+    "level_id": 5,
+    "slot_index": 3,
+    "category": "OOP",
+    "format": "mcq",
+    "difficulty": 2,
+    "is_story_fixed": false,
+    "prompt": "Which OOP concept allows `RoomScreen` and `PuzzleScreen` to share a `draw()` interface with different behaviors?",
+    "payload": {
+      "options": [
+        "Encapsulation",
+        "Polymorphism",
+        "Serialization",
+        "Normalization"
+      ],
+      "answer": "Polymorphism",
+      "digit": "4"
+    },
+    "hint": "Literally means 'many forms' under one shared contract.",
+    "explanation": "Polymorphism lets `ScreenManager` call `.draw()` on any `BaseScreen` subclass."
+  },
+  {
+    "id": "q05_4",
+    "level_id": 5,
+    "slot_index": 4,
+    "category": "English",
+    "format": "mcq",
+    "difficulty": 2,
+    "is_story_fixed": false,
+    "prompt": "What is the best antonym for 'obscure'?",
+    "payload": {
+      "options": [
+        "Hidden",
+        "Clear",
+        "Vague",
+        "Dim"
+      ],
+      "answer": "Clear",
+      "digit": "9"
+    },
+    "hint": "Look for the word meaning easy to see or understand.",
+    "explanation": "'Obscure' means unclear or hidden; its opposite is 'Clear'."
+  },
+  {
+    "id": "q06_0",
+    "level_id": 6,
+    "slot_index": 0,
+    "category": "Mystery Clue",
+    "format": "mcq",
+    "difficulty": 3,
+    "is_story_fixed": true,
+    "prompt": "What did the coded 21:40 telegram order done before midnight?",
+    "payload": {
+      "options": [
+        "Burn the manor",
+        "Cut the lantern beacon",
+        "Sink the skiff",
+        "Seal the bank"
+      ],
+      "answer": "Cut the lantern beacon",
+      "digit": "0"
+    },
+    "hint": "Check the Coded Telegraph Strip clue.",
+    "explanation": "The wire explicitly read: 'CUT LANTERN BEFORE MIDNIGHT.'"
+  },
+  {
+    "id": "q06_1",
+    "level_id": 6,
+    "slot_index": 1,
+    "category": "Logic & Math",
+    "format": "short_answer",
+    "difficulty": 3,
+    "is_story_fixed": false,
+    "prompt": "If A=1, B=2, ..., Z=26, what is the sum of the letters in 'CODE'?",
+    "payload": {
+      "answer": "27",
+      "digit": "7"
+    },
+    "hint": "C=3, O=15, D=4, E=5.",
+    "explanation": "3 + 15 + 4 + 5 = 27."
+  },
+  {
+    "id": "q06_2",
+    "level_id": 6,
+    "slot_index": 2,
+    "category": "Python",
+    "format": "debug_code",
+    "difficulty": 3,
+    "is_story_fixed": false,
+    "prompt": "Fix `safe_last(items)` so it returns the last element, or `None` if `items` is empty.",
+    "payload": {
+      "starter_code": "def safe_last(items):\n    if len(items) == 0:\n        return None\n    return items[len(items)]\n",
+      "test_cases": [
+        {
+          "call": "safe_last([10, 20, 30])",
+          "expected": 30
+        },
+        {
+          "call": "safe_last(['only'])",
+          "expected": "only"
+        },
+        {
+          "call": "safe_last([])",
+          "expected": null
+        }
+      ],
+      "digit": "3"
+    },
+    "hint": "Python lists are 0-indexed, so `len(items)` is off by 1.",
+    "explanation": "Change `items[len(items)]` to `items[-1]` (or `items[len(items) - 1]`)."
+  },
+  {
+    "id": "q06_3",
+    "level_id": 6,
+    "slot_index": 3,
+    "category": "Python",
+    "format": "predict_output",
+    "difficulty": 3,
+    "is_story_fixed": false,
+    "prompt": "What does this comprehension output?",
+    "payload": {
+      "code": "res = [x * x for x in range(1, 5) if x % 2 == 1]\nprint(res)",
+      "options": [
+        "[1, 4, 9, 16]",
+        "[1, 9]",
+        "[4, 16]",
+        "[1, 3]"
+      ],
+      "answer": "[1, 9]",
+      "digit": "8"
+    },
+    "hint": "Odd numbers in range(1, 5) are 1 and 3.",
+    "explanation": "Only 1 and 3 pass `x % 2 == 1`; squaring them produces `[1, 9]`."
+  },
+  {
+    "id": "q06_4",
+    "level_id": 6,
+    "slot_index": 4,
+    "category": "Computer Science",
+    "format": "mcq",
+    "difficulty": 3,
+    "is_story_fixed": false,
+    "prompt": "Which protocol encrypts HTTP traffic using TLS?",
+    "payload": {
+      "options": [
+        "FTP",
+        "SMTP",
+        "HTTPS",
+        "DNS"
+      ],
+      "answer": "HTTPS",
+      "digit": "2"
+    },
+    "hint": "Look for the secure variant of HTTP.",
+    "explanation": "HTTPS wraps HTTP over TLS to protect data in transit."
+  },
+  {
+    "id": "q07_0",
+    "level_id": 7,
+    "slot_index": 0,
+    "category": "Mystery Clue",
+    "format": "mcq",
+    "difficulty": 3,
+    "is_story_fixed": true,
+    "prompt": "How many days before the storm did Richard double insurance policy #884?",
+    "payload": {
+      "options": [
+        "2 days",
+        "6 days",
+        "14 days",
+        "30 days"
+      ],
+      "answer": "6 days",
+      "digit": "6"
+    },
+    "hint": "Check the Torn Insurance Receipt clue in Vance Estate Parlor.",
+    "explanation": "Policy #884 was doubled on October 12 \u2014 six days before the October 18 storm."
+  },
+  {
+    "id": "q07_1",
+    "level_id": 7,
+    "slot_index": 1,
+    "category": "Logic & Math",
+    "format": "mcq",
+    "difficulty": 3,
+    "is_story_fixed": false,
+    "prompt": "Richard says 'Victor burned the log.' Victor says 'I hid Alexander's trail.' If exactly one is lying about Richard's innocence, who is guilty of sabotage?",
+    "payload": {
+      "options": [
+        "Richard",
+        "Victor",
+        "Eleanor",
+        "Cannot tell"
+      ],
+      "answer": "Richard",
+      "digit": "4"
+    },
+    "hint": "Victor's statement explains burning the log as protection, matching the forged ledger.",
+    "explanation": "Both physical clues (ledger + policy) implicate Richard, not Victor."
+  },
+  {
+    "id": "q07_2",
+    "level_id": 7,
+    "slot_index": 2,
+    "category": "Python",
+    "format": "predict_output",
+    "difficulty": 3,
+    "is_story_fixed": false,
+    "prompt": "What does this recursive function return for `mystery(4)`?",
+    "payload": {
+      "code": "def mystery(n):\n    if n <= 1:\n        return 1\n    return n + mystery(n - 1)\nprint(mystery(4))",
+      "options": [
+        "4",
+        "7",
+        "10",
+        "24"
+      ],
+      "answer": "10",
+      "digit": "1"
+    },
+    "hint": "Trace: 4 + 3 + 2 + 1.",
+    "explanation": "It sums integers from 1 to n, so `mystery(4)` returns 4 + 3 + 2 + 1 = 10."
+  },
+  {
+    "id": "q07_3",
+    "level_id": 7,
+    "slot_index": 3,
+    "category": "SQL",
+    "format": "sql_query",
+    "difficulty": 3,
+    "is_story_fixed": false,
+    "prompt": "Count how many rows exist in `suspects` where `alibi_verified = 0` (alias isn't required).",
+    "payload": {
+      "schema_sql": "CREATE TABLE suspects (name TEXT, alibi_verified INT);INSERT INTO suspects VALUES ('Richard', 0), ('Eleanor', 1), ('Victor', 1);",
+      "expected_rows": [
+        [
+          1
+        ]
+      ],
+      "starter_code": "SELECT COUNT(*)\nFROM suspects\n",
+      "digit": "9"
+    },
+    "hint": "Add `WHERE alibi_verified = 0`.",
+    "explanation": "Only Richard has `alibi_verified = 0`, so the count is 1."
+  },
+  {
+    "id": "q07_4",
+    "level_id": 7,
+    "slot_index": 4,
+    "category": "General Knowledge",
+    "format": "mcq",
+    "difficulty": 3,
+    "is_story_fixed": false,
+    "prompt": "Which HTTP status code indicates 'Unauthorized' (authentication required)?",
+    "payload": {
+      "options": [
+        "200",
+        "301",
+        "401",
+        "500"
+      ],
+      "answer": "401",
+      "digit": "5"
+    },
+    "hint": "4xx codes represent client errors; 404 is Not Found.",
+    "explanation": "401 means Unauthorized; 403 means Forbidden."
+  },
+  {
+    "id": "q08_0",
+    "level_id": 8,
+    "slot_index": 0,
+    "category": "Mystery Clue",
+    "format": "mcq",
+    "difficulty": 3,
+    "is_story_fixed": true,
+    "prompt": "According to Eleanor's Encrypted Bookmark, how many positions back do you shift a Caesar cipher?",
+    "payload": {
+      "options": [
+        "1",
+        "2",
+        "3",
+        "5"
+      ],
+      "answer": "3",
+      "digit": "3"
+    },
+    "hint": "Inspect the Encrypted Bookmark clue.",
+    "explanation": "Alexander used a classic Caesar shift of 3 on his island gates."
+  },
+  {
+    "id": "q08_1",
+    "level_id": 8,
+    "slot_index": 1,
+    "category": "Logic & Math",
+    "format": "short_answer",
+    "difficulty": 3,
+    "is_story_fixed": false,
+    "prompt": "Decode the Caesar-shifted clue 'NHB' by shifting each letter BACK by 3 (e.g., D -> A).",
+    "payload": {
+      "answer": "KEY",
+      "digit": "8"
+    },
+    "hint": "N->K, H->E, B wraps back 3 letters to Y.",
+    "explanation": "N(-3)=K, H(-3)=E, B(-3)=Y, spelling KEY."
+  },
+  {
+    "id": "q08_2",
+    "level_id": 8,
+    "slot_index": 2,
+    "category": "Python",
+    "format": "code_write",
+    "difficulty": 3,
+    "is_story_fixed": false,
+    "prompt": "Write `is_palindrome(text)` returning True if `text` reads the same backward (case-insensitive).",
+    "payload": {
+      "starter_code": "def is_palindrome(text):\n    # return True or False\n    pass\n",
+      "test_cases": [
+        {
+          "call": "is_palindrome('Radar')",
+          "expected": true
+        },
+        {
+          "call": "is_palindrome('level')",
+          "expected": true
+        },
+        {
+          "call": "is_palindrome('clue')",
+          "expected": false
+        }
+      ],
+      "digit": "2"
+    },
+    "hint": "Lowercase `text`, then compare it to `text[::-1]`.",
+    "explanation": "`s = text.lower(); return s == s[::-1]` cleanly solves palindrome checks."
+  },
+  {
+    "id": "q08_3",
+    "level_id": 8,
+    "slot_index": 3,
+    "category": "OOP",
+    "format": "mcq",
+    "difficulty": 3,
+    "is_story_fixed": false,
+    "prompt": "Why do we prefix internal attributes with `_` (like `self._items`) in Python?",
+    "payload": {
+      "options": [
+        "Makes them read-only in hardware",
+        "Signals encapsulation / internal use",
+        "Deletes them on exit",
+        "Speeds up loops"
+      ],
+      "answer": "Signals encapsulation / internal use",
+      "digit": "7"
+    },
+    "hint": "Python favors convention over strict compiler locks.",
+    "explanation": "A leading underscore warns callers that an attribute is internal implementation detail."
+  },
+  {
+    "id": "q08_4",
+    "level_id": 8,
+    "slot_index": 4,
+    "category": "English",
+    "format": "mcq",
+    "difficulty": 3,
+    "is_story_fixed": false,
+    "prompt": "Choose the correctly spelled word:",
+    "payload": {
+      "options": [
+        "Occurence",
+        "Occurrence",
+        "Occurance",
+        "Ocurrence"
+      ],
+      "answer": "Occurrence",
+      "digit": "0"
+    },
+    "hint": "It has double 'c' and double 'r'.",
+    "explanation": "'Occurrence' is spelled O-C-C-U-R-R-E-N-C-E."
+  },
+  {
+    "id": "q09_0",
+    "level_id": 9,
+    "slot_index": 0,
+    "category": "Mystery Clue",
+    "format": "mcq",
+    "difficulty": 3,
+    "is_story_fixed": true,
+    "prompt": "What vessel name is engraved on Victor's scorched brass compass?",
+    "payload": {
+      "options": [
+        "S.S. Horizon",
+        "S.S. Vance",
+        "HMS Crown",
+        "Lady Eleanor"
+      ],
+      "answer": "S.S. Horizon",
+      "digit": "9"
+    },
+    "hint": "Check the Scorched Brass Compass clue in Victor's Boathouse.",
+    "explanation": "The compass bears the engraving 'S.S. Horizon' \u2014 linked to Alexander's escape skiff."
+  },
+  {
+    "id": "q09_1",
+    "level_id": 9,
+    "slot_index": 1,
+    "category": "Logic & Math",
+    "format": "short_answer",
+    "difficulty": 3,
+    "is_story_fixed": false,
+    "prompt": "A boat travels 24 km upstream in 4 hours and returns 24 km downstream in 2 hours. What is the boat's speed in still water (km/h)?",
+    "payload": {
+      "answer": "9",
+      "digit": "9"
+    },
+    "hint": "Upstream speed = 6 km/h, downstream speed = 12 km/h. Average them.",
+    "explanation": "(6 + 12) / 2 = 9 km/h in still water (and current speed = 3 km/h)."
+  },
+  {
+    "id": "q09_2",
+    "level_id": 9,
+    "slot_index": 2,
+    "category": "Python",
+    "format": "find_error",
+    "difficulty": 3,
+    "is_story_fixed": false,
+    "prompt": "Why does this function fail when called as `add_item('key')` twice?",
+    "payload": {
+      "code": "1: def add_item(item, bag=[]):\n2:     bag.append(item)\n3:     return bag",
+      "options": [
+        "Syntax error on line 1",
+        "Mutable default argument shared across calls",
+        "append returns None",
+        "No error"
+      ],
+      "answer": "Mutable default argument shared across calls",
+      "digit": "5"
+    },
+    "hint": "Default list objects are created once when the function is defined.",
+    "explanation": "Using `bag=[]` shares the same list across calls; use `bag=None` instead."
+  },
+  {
+    "id": "q09_3",
+    "level_id": 9,
+    "slot_index": 3,
+    "category": "SQL",
+    "format": "mcq",
+    "difficulty": 3,
+    "is_story_fixed": false,
+    "prompt": "Which JOIN returns all rows from the left table and matching rows from the right table?",
+    "payload": {
+      "options": [
+        "INNER JOIN",
+        "LEFT JOIN",
+        "CROSS JOIN",
+        "SELF JOIN"
+      ],
+      "answer": "LEFT JOIN",
+      "digit": "1"
+    },
+    "hint": "Unmatched right-side columns become NULL.",
+    "explanation": "LEFT JOIN preserves every row from the left table regardless of right matches."
+  },
+  {
+    "id": "q09_4",
+    "level_id": 9,
+    "slot_index": 4,
+    "category": "Computer Science",
+    "format": "mcq",
+    "difficulty": 3,
+    "is_story_fixed": false,
+    "prompt": "Which data structure gives average O(1) lookup time by key?",
+    "payload": {
+      "options": [
+        "Linked List",
+        "Hash Map (dict)",
+        "Binary Search Tree",
+        "Queue"
+      ],
+      "answer": "Hash Map (dict)",
+      "digit": "4"
+    },
+    "hint": "Python's `dict` implements this structure.",
+    "explanation": "A Hash Map computes a bucket index from the key for average O(1) lookups."
+  },
+  {
+    "id": "q10_0",
+    "level_id": 10,
+    "slot_index": 0,
+    "category": "Mystery Clue",
+    "format": "mcq",
+    "difficulty": 4,
+    "is_story_fixed": true,
+    "prompt": "What did the mooring rope at the Wrecked Dock reveal?",
+    "payload": {
+      "options": [
+        "Storm fraying",
+        "A clean knife cut",
+        "Termite damage",
+        "Brand new fibers"
+      ],
+      "answer": "A clean knife cut",
+      "digit": "2"
+    },
+    "hint": "Inspect the Cut Mooring Rope clue.",
+    "explanation": "The hemp rope was sliced cleanly with a blade \u2014 clear sabotage."
+  },
+  {
+    "id": "q10_1",
+    "level_id": 10,
+    "slot_index": 1,
+    "category": "Logic & Math",
+    "format": "short_answer",
+    "difficulty": 4,
+    "is_story_fixed": false,
+    "prompt": "How many distinct 2-letter codes can be formed using the letters A, B, C, D without repetition?",
+    "payload": {
+      "answer": "12",
+      "digit": "2"
+    },
+    "hint": "4 choices for the first letter \u00d7 3 choices for the second.",
+    "explanation": "Permutations P(4, 2) = 4 \u00d7 3 = 12 distinct 2-letter codes."
+  },
+  {
+    "id": "q10_2",
+    "level_id": 10,
+    "slot_index": 2,
+    "category": "Python",
+    "format": "code_write",
+    "difficulty": 4,
+    "is_story_fixed": false,
+    "prompt": "Write `second_largest(nums)` returning the second largest *unique* integer in `nums`.",
+    "payload": {
+      "starter_code": "def second_largest(nums):\n    # assume at least 2 unique numbers\n    pass\n",
+      "test_cases": [
+        {
+          "call": "second_largest([3, 1, 4, 4, 2])",
+          "expected": 3
+        },
+        {
+          "call": "second_largest([10, 20])",
+          "expected": 10
+        },
+        {
+          "call": "second_largest([-5, -1, -3])",
+          "expected": -3
+        }
+      ],
+      "digit": "7"
+    },
+    "hint": "Deduplicate with `set(nums)`, sort it, and take index `-2`.",
+    "explanation": "`return sorted(set(nums))[-2]` handles duplicates and negative numbers cleanly."
+  },
+  {
+    "id": "q10_3",
+    "level_id": 10,
+    "slot_index": 3,
+    "category": "Python",
+    "format": "predict_output",
+    "difficulty": 4,
+    "is_story_fixed": false,
+    "prompt": "Predict what Python prints:",
+    "payload": {
+      "code": "a = [1, 2]\nb = a\nb.append(3)\nprint(len(a))",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "Error"
+      ],
+      "answer": "3",
+      "digit": "3"
+    },
+    "hint": "`b = a` copies the reference, not the list itself.",
+    "explanation": "Both `a` and `b` point to the same list object, so appending via `b` mutates `a` too."
+  },
+  {
+    "id": "q10_4",
+    "level_id": 10,
+    "slot_index": 4,
+    "category": "General Knowledge",
+    "format": "mcq",
+    "difficulty": 4,
+    "is_story_fixed": false,
+    "prompt": "Which ACID property guarantees a database save either fully succeeds or fully rolls back?",
+    "payload": {
+      "options": [
+        "Atomicity",
+        "Consistency",
+        "Isolation",
+        "Durability"
+      ],
+      "answer": "Atomicity",
+      "digit": "6"
+    },
+    "hint": "Think 'all-or-nothing' like an indivisible atom.",
+    "explanation": "Atomicity ensures partial writes never leave the database corrupted."
+  },
+  {
+    "id": "q11_0",
+    "level_id": 11,
+    "slot_index": 0,
+    "category": "Mystery Clue",
+    "format": "mcq",
+    "difficulty": 4,
+    "is_story_fixed": true,
+    "prompt": "What year appears on Alexander's caretaker note inside the lighthouse?",
+    "payload": {
+      "options": [
+        "1998",
+        "2008",
+        "2023",
+        "2026"
+      ],
+      "answer": "2023",
+      "digit": "3"
+    },
+    "hint": "Review the 2023 Caretaker Note clue.",
+    "explanation": "Dated 2023, it proves Alexander survived 1998 and stayed safe in exile."
+  },
+  {
+    "id": "q11_1",
+    "level_id": 11,
+    "slot_index": 1,
+    "category": "Logic & Math",
+    "format": "short_answer",
+    "difficulty": 4,
+    "is_story_fixed": false,
+    "prompt": "A lighthouse flashes every 6 seconds and a bell tolls every 8 seconds. If both fire together at t=0, after how many seconds do they next coincide?",
+    "payload": {
+      "answer": "24",
+      "digit": "4"
+    },
+    "hint": "Find the Least Common Multiple (LCM) of 6 and 8.",
+    "explanation": "LCM(6, 8) = 24 seconds."
+  },
+  {
+    "id": "q11_2",
+    "level_id": 11,
+    "slot_index": 2,
+    "category": "Python",
+    "format": "predict_output",
+    "difficulty": 4,
+    "is_story_fixed": false,
+    "prompt": "What is the output of this `try/finally` block?",
+    "payload": {
+      "code": "def f():\n    try:\n        return 'A'\n    finally:\n        return 'B'\nprint(f())",
+      "options": [
+        "A",
+        "B",
+        "AB",
+        "None"
+      ],
+      "answer": "B",
+      "digit": "8"
+    },
+    "hint": "`finally` always executes before a function finishes returning.",
+    "explanation": "The `return 'B'` inside `finally` overrides `return 'A'`."
+  },
+  {
+    "id": "q11_3",
+    "level_id": 11,
+    "slot_index": 3,
+    "category": "SQL",
+    "format": "sql_query",
+    "difficulty": 4,
+    "is_story_fixed": false,
+    "prompt": "Compute the total `amount` from `transfers` grouped by `sender`, showing only `sender` and total for `'Richard'`.",
+    "payload": {
+      "schema_sql": "CREATE TABLE transfers (sender TEXT, amount INT);INSERT INTO transfers VALUES ('Richard', 15000), ('Richard', 25000), ('Eleanor', 500);",
+      "expected_rows": [
+        [
+          "Richard",
+          40000
+        ]
+      ],
+      "starter_code": "SELECT sender, SUM(amount)\nFROM transfers\n",
+      "digit": "1"
+    },
+    "hint": "Use `WHERE sender = 'Richard' GROUP BY sender`.",
+    "explanation": "Richard's two transfers sum to 40,000."
+  },
+  {
+    "id": "q11_4",
+    "level_id": 11,
+    "slot_index": 4,
+    "category": "English",
+    "format": "mcq",
+    "difficulty": 4,
+    "is_story_fixed": false,
+    "prompt": "Which word best describes someone who refuses to reveal a sworn secret even under suspicion?",
+    "payload": {
+      "options": [
+        "Garrulous",
+        "Reticent",
+        "Frivolous",
+        "Verbose"
+      ],
+      "answer": "Reticent",
+      "digit": "5"
+    },
+    "hint": "Victor Hale spoke very little for 28 years.",
+    "explanation": "'Reticent' means not revealing one's thoughts or secrets readily."
+  },
+  {
+    "id": "q12_0",
+    "level_id": 12,
+    "slot_index": 0,
+    "category": "Mystery Clue",
+    "format": "mcq",
+    "difficulty": 4,
+    "is_story_fixed": true,
+    "prompt": "What motto is carved into the Sea Cave's royal seal?",
+    "payload": {
+      "options": [
+        "Fortune Favors Silence",
+        "Truth and Crown Travel Together",
+        "Beware the Rising Tide",
+        "One Key Rules All"
+      ],
+      "answer": "Truth and Crown Travel Together",
+      "digit": "7"
+    },
+    "hint": "Check the Royal Seal Engraving clue.",
+    "explanation": "The motto hints that the reliquary pairs the sapphire crown seal with historical truth."
+  },
+  {
+    "id": "q12_1",
+    "level_id": 12,
+    "slot_index": 1,
+    "category": "Logic & Math",
+    "format": "short_answer",
+    "difficulty": 4,
+    "is_story_fixed": false,
+    "prompt": "What is the sum of the first 10 positive integers (1 + 2 + ... + 10)?",
+    "payload": {
+      "answer": "55",
+      "digit": "5"
+    },
+    "hint": "Use Gauss's formula: n * (n + 1) / 2.",
+    "explanation": "10 * 11 / 2 = 55."
+  },
+  {
+    "id": "q12_2",
+    "level_id": 12,
+    "slot_index": 2,
+    "category": "Python",
+    "format": "debug_code",
+    "difficulty": 4,
+    "is_story_fixed": false,
+    "prompt": "Fix `freq_map(words)` so it counts each word correctly without raising KeyError.",
+    "payload": {
+      "starter_code": "def freq_map(words):\n    counts = {}\n    for w in words:\n        counts[w] += 1\n    return counts\n",
+      "test_cases": [
+        {
+          "call": "freq_map(['a', 'b', 'a'])",
+          "expected": {
+            "a": 2,
+            "b": 1
+          }
+        },
+        {
+          "call": "freq_map([])",
+          "expected": {}
+        }
+      ],
+      "digit": "9"
+    },
+    "hint": "Use `counts.get(w, 0) + 1`.",
+    "explanation": "Replacing `counts[w] += 1` with `counts[w] = counts.get(w, 0) + 1` prevents KeyError."
+  },
+  {
+    "id": "q12_3",
+    "level_id": 12,
+    "slot_index": 3,
+    "category": "Computer Science",
+    "format": "mcq",
+    "difficulty": 4,
+    "is_story_fixed": false,
+    "prompt": "In Big-O notation, what is the worst-case time complexity of Merge Sort?",
+    "payload": {
+      "options": [
+        "O(n)",
+        "O(n log n)",
+        "O(n^2)",
+        "O(log n)"
+      ],
+      "answer": "O(n log n)",
+      "digit": "4"
+    },
+    "hint": "Merge Sort always splits evenly and merges in linear time.",
+    "explanation": "Even in worst case, Merge Sort runs in O(n log n) time."
+  },
+  {
+    "id": "q12_4",
+    "level_id": 12,
+    "slot_index": 4,
+    "category": "SQL",
+    "format": "mcq",
+    "difficulty": 4,
+    "is_story_fixed": false,
+    "prompt": "Why must user input NEVER be concatenated directly into SQL strings?",
+    "payload": {
+      "options": [
+        "Makes queries uppercase",
+        "Risks SQL injection attacks",
+        "Disables indexes forever",
+        "Breaks UTF-8 fonts"
+      ],
+      "answer": "Risks SQL injection attacks",
+      "digit": "0"
+    },
+    "hint": "Always use `?` placeholders in sqlite3.",
+    "explanation": "Parameterized queries separate SQL code from data, preventing SQL injection."
+  },
+  {
+    "id": "q13_0",
+    "level_id": 13,
+    "slot_index": 0,
+    "category": "Mystery Clue",
+    "format": "mcq",
+    "difficulty": 5,
+    "is_story_fixed": true,
+    "prompt": "In Alexander's 2023 signed confession, who actually saved his life?",
+    "payload": {
+      "options": [
+        "Richard Vance",
+        "Victor Hale",
+        "A harbor clerk",
+        "The syndicate"
+      ],
+      "answer": "Victor Hale",
+      "digit": "8"
+    },
+    "hint": "Read Alexander's Final Confession clue carefully.",
+    "explanation": "Alexander wrote: 'Richard sold our route. Victor saved my life. Eleanor held my truth.'"
+  },
+  {
+    "id": "q13_1",
+    "level_id": 13,
+    "slot_index": 1,
+    "category": "Logic & Math",
+    "format": "short_answer",
+    "difficulty": 5,
+    "is_story_fixed": false,
+    "prompt": "In a group of 5 people, everyone shakes hands with everyone else exactly once. How many handshakes happen?",
+    "payload": {
+      "answer": "10",
+      "digit": "0"
+    },
+    "hint": "Use n * (n - 1) / 2.",
+    "explanation": "5 * 4 / 2 = 10 unique handshakes."
+  },
+  {
+    "id": "q13_2",
+    "level_id": 13,
+    "slot_index": 2,
+    "category": "Python",
+    "format": "code_write",
+    "difficulty": 5,
+    "is_story_fixed": false,
+    "prompt": "Write `two_sum_indices(nums, target)` returning a tuple `(i, j)` with `i < j` whose values add up to `target`.",
+    "payload": {
+      "starter_code": "def two_sum_indices(nums, target):\n    # return (i, j) with nums[i] + nums[j] == target\n    pass\n",
+      "test_cases": [
+        {
+          "call": "list(two_sum_indices([2, 7, 11, 15], 9))",
+          "expected": [
+            0,
+            1
+          ]
+        },
+        {
+          "call": "list(two_sum_indices([3, 2, 4], 6))",
+          "expected": [
+            1,
+            2
+          ]
+        }
+      ],
+      "digit": "6"
+    },
+    "hint": "Track seen numbers and their indices in a dictionary `seen = {}`.",
+    "explanation": "A hash map solves Two Sum in O(n) single pass."
+  },
+  {
+    "id": "q13_3",
+    "level_id": 13,
+    "slot_index": 3,
+    "category": "Python",
+    "format": "predict_output",
+    "difficulty": 5,
+    "is_story_fixed": false,
+    "prompt": "What does `sorted(['bb', 'a', 'ccc'], key=len)` evaluate to?",
+    "payload": {
+      "code": "print(sorted(['bb', 'a', 'ccc'], key=len))",
+      "options": [
+        "['a', 'bb', 'ccc']",
+        "['bb', 'a', 'ccc']",
+        "['ccc', 'bb', 'a']",
+        "Error"
+      ],
+      "answer": "['a', 'bb', 'ccc']",
+      "digit": "2"
+    },
+    "hint": "The `key=len` function sorts strings from shortest to longest.",
+    "explanation": "Lengths are 1, 2, 3 -> `['a', 'bb', 'ccc']`."
+  },
+  {
+    "id": "q13_4",
+    "level_id": 13,
+    "slot_index": 4,
+    "category": "Computer Science",
+    "format": "mcq",
+    "difficulty": 5,
+    "is_story_fixed": false,
+    "prompt": "Which traversal of a Binary Search Tree visits keys in sorted ascending order?",
+    "payload": {
+      "options": [
+        "Pre-order",
+        "In-order",
+        "Post-order",
+        "Level-order"
+      ],
+      "answer": "In-order",
+      "digit": "4"
+    },
+    "hint": "Visit Left -> Node -> Right.",
+    "explanation": "In-order traversal visits smaller left subtrees before root and right subtrees."
+  },
+  {
+    "id": "q14_0",
+    "level_id": 14,
+    "slot_index": 0,
+    "category": "Mystery Clue",
+    "format": "mcq",
+    "difficulty": 5,
+    "is_story_fixed": true,
+    "prompt": "What does the Sunken Maritime Ledger authenticate?",
+    "payload": {
+      "options": [
+        "Richard's innocence",
+        "Rightful stewardship of the royal archive",
+        "A bank loan from 2026",
+        "The storm forecast"
+      ],
+      "answer": "Rightful stewardship of the royal archive",
+      "digit": "5"
+    },
+    "hint": "Review The Sunken Maritime Ledger clue.",
+    "explanation": "Paired with the sapphire seal, the ledger authenticates the coastal royal archive."
+  },
+  {
+    "id": "q14_1",
+    "level_id": 14,
+    "slot_index": 1,
+    "category": "Logic & Math",
+    "format": "short_answer",
+    "difficulty": 5,
+    "is_story_fixed": false,
+    "prompt": "What is the probability (as a percentage, digits only) of rolling a sum of 7 on two fair 6-sided dice? Round to nearest integer.",
+    "payload": {
+      "answer": "17",
+      "digit": "7"
+    },
+    "hint": "6 out of 36 outcomes sum to 7.",
+    "explanation": "6/36 = 1/6 \u2248 16.67%, which rounds to 17%."
+  },
+  {
+    "id": "q14_2",
+    "level_id": 14,
+    "slot_index": 2,
+    "category": "Python",
+    "format": "code_write",
+    "difficulty": 5,
+    "is_story_fixed": false,
+    "prompt": "Write `flatten_once(matrix)` turning a 2D list like `[[1, 2], [3]]` into `[1, 2, 3]`.",
+    "payload": {
+      "starter_code": "def flatten_once(matrix):\n    # return flattened list\n    pass\n",
+      "test_cases": [
+        {
+          "call": "flatten_once([[1, 2], [3, 4], [5]])",
+          "expected": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ]
+        },
+        {
+          "call": "flatten_once([[], [7]])",
+          "expected": [
+            7
+          ]
+        }
+      ],
+      "digit": "3"
+    },
+    "hint": "Use nested comprehension: `[x for row in matrix for x in row]`.",
+    "explanation": "Iterating row by row flattens one nesting level cleanly in O(N) time."
+  },
+  {
+    "id": "q14_3",
+    "level_id": 14,
+    "slot_index": 3,
+    "category": "SQL",
+    "format": "sql_query",
+    "difficulty": 5,
+    "is_story_fixed": false,
+    "prompt": "Find the `name` of the vault artifact with the highest `value` in `artifacts`.",
+    "payload": {
+      "schema_sql": "CREATE TABLE artifacts (name TEXT, value INT);INSERT INTO artifacts VALUES ('Compass', 300), ('Heart Seal', 9500), ('Ledger', 4200);",
+      "expected_rows": [
+        [
+          "Heart Seal"
+        ]
+      ],
+      "starter_code": "SELECT name\nFROM artifacts\n",
+      "digit": "9"
+    },
+    "hint": "Use `ORDER BY value DESC LIMIT 1`.",
+    "explanation": "Ordering descending by value and limiting to 1 returns `Heart Seal`."
+  },
+  {
+    "id": "q14_4",
+    "level_id": 14,
+    "slot_index": 4,
+    "category": "OOP",
+    "format": "mcq",
+    "difficulty": 5,
+    "is_story_fixed": false,
+    "prompt": "In SOLID principles, what does the 'S' stand for?",
+    "payload": {
+      "options": [
+        "Static Typing",
+        "Single Responsibility Principle",
+        "Secure Encapsulation",
+        "Shared Inheritance"
+      ],
+      "answer": "Single Responsibility Principle",
+      "digit": "1"
+    },
+    "hint": "Each class should have one clear reason to change.",
+    "explanation": "Single Responsibility keeps modules cohesive, testable, and maintainable."
+  },
+  {
+    "id": "q15_0",
+    "level_id": 15,
+    "slot_index": 0,
+    "category": "Mystery Clue",
+    "format": "mcq",
+    "difficulty": 5,
+    "is_story_fixed": true,
+    "prompt": "Final Verdict: Who orchestrated the 1998 betrayal and beacon sabotage?",
+    "payload": {
+      "options": [
+        "Richard Vance",
+        "Eleanor Ward",
+        "Victor Hale",
+        "Alexander Blackwood"
+      ],
+      "answer": "Richard Vance",
+      "digit": "9"
+    },
+    "hint": "Combine the forged ledger, doubled policy, telegram, and Alexander's 2023 confession.",
+    "explanation": "Every decisive clue points to Richard Vance; Victor protected Alexander and Eleanor summoned you."
+  },
+  {
+    "id": "q15_1",
+    "level_id": 15,
+    "slot_index": 1,
+    "category": "Logic & Math",
+    "format": "short_answer",
+    "difficulty": 5,
+    "is_story_fixed": false,
+    "prompt": "What is the 8th Fibonacci number if the sequence starts 1, 1, 2, 3, 5, 8, ...?",
+    "payload": {
+      "answer": "21",
+      "digit": "1"
+    },
+    "hint": "Continue: 6th=8, 7th=13, 8th=?",
+    "explanation": "1, 1, 2, 3, 5, 8, 13, 21."
+  },
+  {
+    "id": "q15_2",
+    "level_id": 15,
+    "slot_index": 2,
+    "category": "Python",
+    "format": "code_write",
+    "difficulty": 5,
+    "is_story_fixed": false,
+    "prompt": "Write `is_anagram(a, b)` returning True if strings `a` and `b` are anagrams (ignore spaces and case).",
+    "payload": {
+      "starter_code": "def is_anagram(a, b):\n    # return True or False\n    pass\n",
+      "test_cases": [
+        {
+          "call": "is_anagram('Listen', 'Silent')",
+          "expected": true
+        },
+        {
+          "call": "is_anagram('Heart Seal', 'Earth Sale')",
+          "expected": true
+        },
+        {
+          "call": "is_anagram('Map', 'Key')",
+          "expected": false
+        }
+      ],
+      "digit": "8"
+    },
+    "hint": "Strip spaces, lowercase, and compare `sorted(...)` of both strings.",
+    "explanation": "Comparing sorted non-space lowercased characters checks exact letter multiplicity."
+  },
+  {
+    "id": "q15_3",
+    "level_id": 15,
+    "slot_index": 3,
+    "category": "Python",
+    "format": "predict_output",
+    "difficulty": 5,
+    "is_story_fixed": false,
+    "prompt": "What does this Python snippet print?",
+    "payload": {
+      "code": "def outer(x):\n    return lambda y: x + y\nadd5 = outer(5)\nprint(add5(7))",
+      "options": [
+        "5",
+        "7",
+        "12",
+        "Error"
+      ],
+      "answer": "12",
+      "digit": "4"
+    },
+    "hint": "This is a closure capturing `x = 5`.",
+    "explanation": "`add5` remembers `x = 5`, so `add5(7)` evaluates to 5 + 7 = 12."
+  },
+  {
+    "id": "q15_4",
+    "level_id": 15,
+    "slot_index": 4,
+    "category": "Computer Science",
+    "format": "mcq",
+    "difficulty": 5,
+    "is_story_fixed": false,
+    "prompt": "Why should untrusted player-submitted Python code NEVER run via raw `exec()` inside the main game process?",
+    "payload": {
+      "options": [
+        "It runs too quickly",
+        "It can crash, freeze, or access files/OS outside the game",
+        "Python forbids exec() in functions",
+        "It disables Pygame colors"
+      ],
+      "answer": "It can crash, freeze, or access files/OS outside the game",
+      "digit": "7"
+    },
+    "hint": "Think about infinite loops, imports like `os`, and memory/file access.",
+    "explanation": "Always validate via AST and isolate execution in a restricted subprocess with timeouts."
+  }
+]

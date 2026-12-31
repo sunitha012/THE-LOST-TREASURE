@@ -1,0 +1,65 @@
+{
+  "level_id": 11,
+  "chapter_id": 4,
+  "chapter_title": "Hidden Island",
+  "title": "The Broken Lantern Room",
+  "subtitle": "Blackwood Lighthouse",
+  "background_key": "backgrounds/room_11.png",
+  "intro_text": "Glass prisms catch faint moonlight around the dead beacon. Beneath the rusted power box lies a deliberately severed copper cable.",
+  "objective_text": "Inspect the sabotaged beacon and unlock the Signal Junction Box.",
+  "completion_text": "The cable cut matches Richard's 21:40 telegram order \u2014 and reveals a secret stairwell!",
+  "box_title": "Signal Junction Box",
+  "box_description": "Locks the mechanism lowering the ladder to the Sea Cave.",
+  "suspect_id": null,
+  "is_finale": false,
+  "requires_clues_for_box": 1,
+  "hotspots": [
+    {
+      "id": "l11_cable",
+      "label": "Severed Beacon Cable",
+      "kind": "clue",
+      "rect": [
+        175,
+        380,
+        195,
+        125
+      ],
+      "inspect_text": "Two copper wires were clipped cleanly with insulated pliers from a mainland kit.",
+      "sprite_key": "objects/clue_doc",
+      "clue_id": "clue_cut_cable",
+      "clue_title": "Severed Beacon Wiring",
+      "clue_description": "Matches the 21:40 sabotage telegram sent the night of the storm.",
+      "is_critical_clue": true
+    },
+    {
+      "id": "l11_log",
+      "label": "2023 Caretaker Note",
+      "kind": "clue",
+      "rect": [
+        485,
+        370,
+        175,
+        115
+      ],
+      "inspect_text": "Recent handwriting dated 2023: 'The tide finally rests. Tell Eleanor I am sorry.'",
+      "sprite_key": "objects/letter",
+      "clue_id": "clue_note_2023",
+      "clue_title": "Alexander's 2023 Note",
+      "clue_description": "Proof Alexander survived 1998 and lived peacefully on the island until 2023.",
+      "is_critical_clue": true
+    },
+    {
+      "id": "l11_box",
+      "label": "Signal Junction Box",
+      "kind": "box",
+      "rect": [
+        900,
+        395,
+        195,
+        150
+      ],
+      "inspect_text": "Unlock the 5-digit circuit panel to reveal the Sea Cave stairs.",
+      "sprite_key": "objects/box"
+    }
+  ]
+}

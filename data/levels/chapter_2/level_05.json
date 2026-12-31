@@ -1,0 +1,61 @@
+{
+  "level_id": 5,
+  "chapter_id": 2,
+  "chapter_title": "Secrets of the Past",
+  "title": "The Harbor Office",
+  "subtitle": "Old Pier \u2014 Dockhouse 4",
+  "background_key": "backgrounds/room_05.png",
+  "intro_text": "Salt air hangs over dusty ledger shelves. The 1998 October logbook has three charred pages torn cleanly from the spine.",
+  "objective_text": "Examine the burned harbor log and unlock the Dockmaster's Safe.",
+  "completion_text": "A carbon copy survives: a lone skiff launched west at 23:15 \u2014 AFTER the storm!",
+  "box_title": "Dockmaster's Safe",
+  "box_description": "Contains the backup night-watch log from October 18, 1998.",
+  "suspect_id": null,
+  "is_finale": false,
+  "requires_clues_for_box": 1,
+  "hotspots": [
+    {
+      "id": "l5_log",
+      "label": "Burned Harbor Log",
+      "kind": "clue",
+      "rect": [
+        175,
+        405,
+        195,
+        125
+      ],
+      "inspect_text": "Soot stains show kerosene was poured over one entry: 'Skiff #7 departed 23:15.'",
+      "sprite_key": "objects/diary",
+      "clue_id": "clue_burned_log",
+      "clue_title": "Skiff #7 Departure (23:15)",
+      "clue_description": "Someone erased proof that a small rescue boat sailed west after the beacon died.",
+      "is_critical_clue": true
+    },
+    {
+      "id": "l5_chart",
+      "label": "Tide Chart (1998)",
+      "kind": "inspect",
+      "rect": [
+        500,
+        340,
+        175,
+        130
+      ],
+      "inspect_text": "Low tide occurred at 23:00 \u2014 calm enough for a skilled captain to slip out.",
+      "sprite_key": "objects/map"
+    },
+    {
+      "id": "l5_box",
+      "label": "Dockmaster's Safe",
+      "kind": "box",
+      "rect": [
+        895,
+        405,
+        200,
+        145
+      ],
+      "inspect_text": "Unlock the carbon copy archive to trace the telegraph wire.",
+      "sprite_key": "objects/box"
+    }
+  ]
+}

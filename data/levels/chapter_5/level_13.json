@@ -1,0 +1,64 @@
+{
+  "level_id": 13,
+  "chapter_id": 5,
+  "chapter_title": "Final Revelation",
+  "title": "The Exile's Study",
+  "subtitle": "Hidden Cliff Chamber",
+  "background_key": "backgrounds/room_13.png",
+  "intro_text": "Dry stone shelves hold twenty-five years of quiet journals. Warm lanterns once burned here while Alexander watched the sea safely out of reach.",
+  "objective_text": "Read Alexander's final journal and unlock the Exile's Cipher Desk.",
+  "completion_text": "You learn Alexander's full story \u2014 and claim half of the reliquary seal key.",
+  "box_title": "Exile's Cipher Desk",
+  "box_description": "Protects Alexander's final signed confession naming Richard Vance.",
+  "suspect_id": null,
+  "is_finale": false,
+  "requires_clues_for_box": 1,
+  "hotspots": [
+    {
+      "id": "l13_confession",
+      "label": "Alexander's Final Confession",
+      "kind": "clue",
+      "rect": [
+        185,
+        385,
+        205,
+        125
+      ],
+      "inspect_text": "Signed 2023: 'Richard sold our route. Victor saved my life. Eleanor held my truth.'",
+      "sprite_key": "objects/diary",
+      "clue_id": "clue_final_confession",
+      "clue_title": "Alexander's 2023 Confession",
+      "clue_description": "Conclusive signed proof of Richard's sabotage, Victor's innocence, and Eleanor's loyalty.",
+      "is_critical_clue": true
+    },
+    {
+      "id": "l13_halfkey",
+      "label": "Sapphire Seal Half",
+      "kind": "item",
+      "rect": [
+        505,
+        420,
+        160,
+        105
+      ],
+      "inspect_text": "One half of the interlocking key to the Heart of the Kingdom.",
+      "sprite_key": "objects/key",
+      "item_id": "item_seal_half",
+      "item_name": "Sapphire Seal Key",
+      "item_description": "Opens the final royal vault inside the Sunken Chamber."
+    },
+    {
+      "id": "l13_box",
+      "label": "Exile's Cipher Desk",
+      "kind": "box",
+      "rect": [
+        900,
+        395,
+        200,
+        150
+      ],
+      "inspect_text": "Five challenging locks protect the passage to the Vault.",
+      "sprite_key": "objects/box"
+    }
+  ]
+}

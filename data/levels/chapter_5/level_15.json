@@ -1,0 +1,76 @@
+{
+  "level_id": 15,
+  "chapter_id": 5,
+  "chapter_title": "Final Revelation",
+  "title": "The Heart of the Kingdom",
+  "subtitle": "Grand Finale Vault",
+  "background_key": "backgrounds/room_15.png",
+  "intro_text": "Candlelight sparkles off the Sapphire Reliquary perched on its obsidian pedestal. Before claiming it, decide whom to accuse \u2014 and prove your mastery.",
+  "objective_text": "Place your final accusation, unlock the Reliquary, and reveal your ending!",
+  "completion_text": "Case closed! Your evidence, decisions, and mastery determine your ending.",
+  "box_title": "The Heart Reliquary",
+  "box_description": "The ultimate 5-digit lock protecting The Heart of the Kingdom.",
+  "suspect_id": null,
+  "is_finale": true,
+  "requires_clues_for_box": 0,
+  "hotspots": [
+    {
+      "id": "l15_accuse_richard",
+      "label": "Accuse Richard Vance",
+      "kind": "inspect",
+      "rect": [
+        120,
+        390,
+        200,
+        100
+      ],
+      "inspect_text": "You formally name Richard Vance as the 1998 saboteur.",
+      "decision_key": "final_accusation",
+      "decision_value": "richard",
+      "sprite_key": "objects/suspect_richard"
+    },
+    {
+      "id": "l15_accuse_eleanor",
+      "label": "Accuse Eleanor Ward",
+      "kind": "inspect",
+      "rect": [
+        350,
+        390,
+        200,
+        100
+      ],
+      "inspect_text": "You formally name Eleanor Ward as the conspirator.",
+      "decision_key": "final_accusation",
+      "decision_value": "eleanor",
+      "sprite_key": "objects/suspect_eleanor"
+    },
+    {
+      "id": "l15_accuse_victor",
+      "label": "Accuse Victor Hale",
+      "kind": "inspect",
+      "rect": [
+        580,
+        390,
+        200,
+        100
+      ],
+      "inspect_text": "You formally name Victor Hale as the traitor.",
+      "decision_key": "final_accusation",
+      "decision_value": "victor",
+      "sprite_key": "objects/suspect_victor"
+    },
+    {
+      "id": "l15_box",
+      "label": "The Heart Reliquary",
+      "kind": "box",
+      "rect": [
+        885,
+        375,
+        225,
+        175
+      ],
+      "inspect_text": "Unlock all 5 final digits to claim the Heart and trigger your ending!",
+      "sprite_key": "objects/box"
+    }
+  ]
+}

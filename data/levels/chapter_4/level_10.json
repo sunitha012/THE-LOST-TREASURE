@@ -1,0 +1,64 @@
+{
+  "level_id": 10,
+  "chapter_id": 4,
+  "chapter_title": "Hidden Island",
+  "title": "The Wrecked Dock",
+  "subtitle": "Blackwood Cove \u2014 North Shore",
+  "background_key": "backgrounds/room_10.png",
+  "intro_text": "Emerald surf laps against splintered pilings. A wooden crate stamped 'BLACKWOOD 1998' rests half-buried in smooth cove gravel.",
+  "objective_text": "Search the shore wreckage and unlock the Waterproof Supply Box.",
+  "completion_text": "Inside lies a dry flare pouch and notes describing a hidden lantern crawlspace.",
+  "box_title": "Waterproof Supply Box",
+  "box_description": "A sealed copper diving case untouched by 28 years of tide.",
+  "suspect_id": null,
+  "is_finale": false,
+  "requires_clues_for_box": 1,
+  "hotspots": [
+    {
+      "id": "l10_crate",
+      "label": "Cut Mooring Rope",
+      "kind": "clue",
+      "rect": [
+        175,
+        420,
+        195,
+        115
+      ],
+      "inspect_text": "The hemp line shows a clean knife cut \u2014 not storm fraying.",
+      "sprite_key": "objects/clue_doc",
+      "clue_id": "clue_cut_rope",
+      "clue_title": "Sabotaged Mooring Line",
+      "clue_description": "A razor-clean blade cut proves the boat was sabotaged before launch.",
+      "is_critical_clue": true
+    },
+    {
+      "id": "l10_rope",
+      "label": "Brass Lantern Handle",
+      "kind": "item",
+      "rect": [
+        495,
+        435,
+        155,
+        105
+      ],
+      "inspect_text": "Fits the jammed hatch inside the lighthouse tower.",
+      "sprite_key": "objects/key",
+      "item_id": "item_lantern_lever",
+      "item_name": "Lantern Hatch Lever",
+      "item_description": "Opens the hidden service hatch beneath the lighthouse lens."
+    },
+    {
+      "id": "l10_box",
+      "label": "Waterproof Supply Box",
+      "kind": "box",
+      "rect": [
+        895,
+        405,
+        200,
+        150
+      ],
+      "inspect_text": "Five weathered dials lock Alexander's island landing supplies.",
+      "sprite_key": "objects/box"
+    }
+  ]
+}

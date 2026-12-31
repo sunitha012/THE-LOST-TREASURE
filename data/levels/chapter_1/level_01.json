@@ -1,0 +1,77 @@
+{
+  "level_id": 1,
+  "chapter_id": 1,
+  "chapter_title": "Mansion Mystery",
+  "title": "The Grand Foyer",
+  "subtitle": "Blackwood Manor \u2014 Entrance Hall",
+  "background_key": "backgrounds/room_01.png",
+  "intro_text": "You arrive at Blackwood Manor after receiving the 2026 anonymous letter. Rain taps the stained glass as a dust-covered brass console catches your flashlight.",
+  "objective_text": "Inspect the foyer clues and unlock the Entrance Dispatch Box.",
+  "completion_text": "The foyer box clicks open, revealing the brass key to Alexander's private study.",
+  "box_title": "Entrance Dispatch Box",
+  "box_description": "A 5-dial brass lock guarding the key to Alexander's Study.",
+  "suspect_id": null,
+  "is_finale": false,
+  "requires_clues_for_box": 1,
+  "hotspots": [
+    {
+      "id": "l1_letter",
+      "label": "Anonymous Letter",
+      "kind": "clue",
+      "rect": [
+        150,
+        390,
+        170,
+        120
+      ],
+      "inspect_text": "The wax seal bears the initials 'E.W.' beside a stamped date: 1998-10-14.",
+      "sprite_key": "objects/letter",
+      "clue_id": "clue_wax_seal",
+      "clue_title": "Wax-Sealed Letter (1998-10-14)",
+      "clue_description": "Dated October 14, 1998 \u2014 four days before the storm \u2014 and sealed with 'E.W.'",
+      "is_critical_clue": true
+    },
+    {
+      "id": "l1_key",
+      "label": "Antique Lantern Key",
+      "kind": "item",
+      "rect": [
+        460,
+        420,
+        145,
+        110
+      ],
+      "inspect_text": "A tarnished iron key tagged 'Manor East Wing'. You pocket it carefully.",
+      "sprite_key": "objects/key",
+      "item_id": "item_manor_key",
+      "item_name": "East Wing Key",
+      "item_description": "Unlocks old wooden drawers inside Blackwood Manor."
+    },
+    {
+      "id": "l1_portrait",
+      "label": "Alexander's Portrait",
+      "kind": "inspect",
+      "rect": [
+        720,
+        210,
+        180,
+        210
+      ],
+      "inspect_text": "The frame hangs slightly crooked, hiding fresh scratch marks on the wallpaper.",
+      "sprite_key": "objects/portrait"
+    },
+    {
+      "id": "l1_box",
+      "label": "Entrance Dispatch Box",
+      "kind": "box",
+      "rect": [
+        950,
+        415,
+        190,
+        145
+      ],
+      "inspect_text": "A 5-digit mahogany lockbox left beneath the stairwell.",
+      "sprite_key": "objects/box"
+    }
+  ]
+}

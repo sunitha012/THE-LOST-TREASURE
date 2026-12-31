@@ -1,0 +1,62 @@
+{
+  "level_id": 7,
+  "chapter_id": 3,
+  "chapter_title": "Three Suspects",
+  "title": "Vance Estate Parlor",
+  "subtitle": "Interrogation \u2014 Richard Vance",
+  "background_key": "backgrounds/room_07.png",
+  "intro_text": "Crystal decanters glint beneath a stern chandelier. Richard Vance awaits you, checking his pocket watch with practiced irritation.",
+  "objective_text": "Question Richard Vance, inspect his desk, and unlock his Travel Folio.",
+  "completion_text": "Richard's alibi cracks! You recover the mainland shipping receipt to Blackwood Cove.",
+  "box_title": "Richard's Travel Folio",
+  "box_description": "Locked folio containing Richard's 1998 insurance and wire receipts.",
+  "suspect_id": "richard",
+  "is_finale": false,
+  "requires_clues_for_box": 1,
+  "hotspots": [
+    {
+      "id": "l7_suspect",
+      "label": "Speak with Richard Vance",
+      "kind": "suspect",
+      "rect": [
+        520,
+        220,
+        185,
+        290
+      ],
+      "inspect_text": "Confront Alexander's business partner about the 1998 ledger.",
+      "sprite_key": "objects/suspect_richard",
+      "suspect_id": "richard"
+    },
+    {
+      "id": "l7_receipt",
+      "label": "Torn Insurance Receipt",
+      "kind": "clue",
+      "rect": [
+        165,
+        420,
+        185,
+        115
+      ],
+      "inspect_text": "Policy #884 was doubled on October 12, 1998 \u2014 six days before the storm.",
+      "sprite_key": "objects/clue_doc",
+      "clue_id": "clue_insurance_policy",
+      "clue_title": "Doubled Policy (#884)",
+      "clue_description": "Richard quietly doubled Alexander's expedition policy six days before vanishing.",
+      "is_critical_clue": true
+    },
+    {
+      "id": "l7_box",
+      "label": "Richard's Travel Folio",
+      "kind": "box",
+      "rect": [
+        900,
+        410,
+        195,
+        145
+      ],
+      "inspect_text": "Unlock the brass folio lock to gather Richard's shipment log.",
+      "sprite_key": "objects/box"
+    }
+  ]
+}

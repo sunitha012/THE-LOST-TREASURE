@@ -1,0 +1,62 @@
+{
+  "level_id": 8,
+  "chapter_id": 3,
+  "chapter_title": "Three Suspects",
+  "title": "Eleanor's Reading Room",
+  "subtitle": "Interrogation \u2014 Eleanor Ward",
+  "background_key": "backgrounds/room_08.png",
+  "intro_text": "Framed star charts and neatly labeled notebooks cover every wall. Eleanor watches quietly as you step beside her desk.",
+  "objective_text": "Speak with Eleanor Ward and unlock her Annotated Research Case.",
+  "completion_text": "Eleanor trusts your casework and reveals the safe island landing chart.",
+  "box_title": "Research Case",
+  "box_description": "Eleanor's encrypted notebook protecting Alexander's cipher notes.",
+  "suspect_id": "eleanor",
+  "is_finale": false,
+  "requires_clues_for_box": 1,
+  "hotspots": [
+    {
+      "id": "l8_suspect",
+      "label": "Speak with Eleanor Ward",
+      "kind": "suspect",
+      "rect": [
+        520,
+        220,
+        185,
+        290
+      ],
+      "inspect_text": "Question Alexander's research assistant about the anonymous letter.",
+      "sprite_key": "objects/suspect_eleanor",
+      "suspect_id": "eleanor"
+    },
+    {
+      "id": "l8_note",
+      "label": "Encrypted Bookmark",
+      "kind": "clue",
+      "rect": [
+        170,
+        405,
+        185,
+        115
+      ],
+      "inspect_text": "A slip reads: 'Shift every letter back by 3 to read the island gate.'",
+      "sprite_key": "objects/letter",
+      "clue_id": "clue_caesar_shift",
+      "clue_title": "Cipher Hint: Shift Back 3",
+      "clue_description": "Alexander loved Caesar ciphers with a shift of 3 for his island locks.",
+      "is_critical_clue": false
+    },
+    {
+      "id": "l8_box",
+      "label": "Research Case",
+      "kind": "box",
+      "rect": [
+        900,
+        410,
+        195,
+        145
+      ],
+      "inspect_text": "Unlock Eleanor's 5-digit case to acquire the cove landing map.",
+      "sprite_key": "objects/box"
+    }
+  ]
+}

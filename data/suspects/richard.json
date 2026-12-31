@@ -1,0 +1,107 @@
+{
+  "suspect_id": "richard",
+  "name": "Richard Vance",
+  "role": "Alexander's Business Partner",
+  "personality": "Polished, impatient, defensive when finances or 1998 timelines are raised.",
+  "motive_summary": "Faced crushing bankruptcy in 1998 and secretly negotiated with a black-market syndicate.",
+  "portrait_key": "characters/richard",
+  "start_node_id": "start",
+  "nodes": [
+    {
+      "id": "start",
+      "mood": "neutral",
+      "text": "You're still digging through Blackwood's dusty estate? I told the police in 1998 — Alexander was reckless, and the storm took him. What do you want?",
+      "choices": [
+        {
+          "label": "Ask about the 1998 expedition finances.",
+          "next_node_id": "finances"
+        },
+        {
+          "label": "Ask where he was the night the beacon failed.",
+          "next_node_id": "alibi"
+        },
+        {
+          "label": "Confront him with the forged ledger.",
+          "next_node_id": "confront",
+          "requires_clue": "clue_forged_ledger"
+        },
+        {
+          "label": "Leave conversation.",
+          "next_node_id": null
+        }
+      ]
+    },
+    {
+      "id": "finances",
+      "mood": "guarded",
+      "text": "Expeditions cost money! Yes, Blackwood Holdings had debts, but I protected the company after Alexander vanished. If anyone tells you I sold his route, they're lying.",
+      "choices": [
+        {
+          "label": "Notice he mentioned 'selling the route' unprompted.",
+          "next_node_id": "slip",
+          "grants_clue_id": "clue_richard_slip",
+          "grants_clue_title": "Richard's Defensive Slip",
+          "grants_clue_desc": "Richard angrily denied 'selling Alexander's route' before you ever accused him of it.",
+          "is_critical_clue": true
+        },
+        {
+          "label": "Ask about his alibi instead.",
+          "next_node_id": "alibi"
+        },
+        {
+          "label": "Step back.",
+          "next_node_id": null
+        }
+      ]
+    },
+    {
+      "id": "slip",
+      "mood": "defensive",
+      "text": "Watch your tone! A businessman hears rumors — that doesn't make him a saboteur. Check the harbor logs if you don't believe me. Oh wait... Victor burned them, didn't he?",
+      "choices": [
+        {
+          "label": "Record that accusation and end talk.",
+          "next_node_id": null,
+          "decision_key": "richard_blamed_victor",
+          "decision_value": "true"
+        },
+        {
+          "label": "Press him on the night of the storm.",
+          "next_node_id": "alibi"
+        }
+      ]
+    },
+    {
+      "id": "alibi",
+      "mood": "neutral",
+      "text": "I was at the mainland telegraph office wiring insurance forms until midnight. The clerk remembers a late storm wire from the cove. Check your precious clues if you doubt me.",
+      "choices": [
+        {
+          "label": "Back to questions.",
+          "next_node_id": "start"
+        },
+        {
+          "label": "Leave.",
+          "next_node_id": null
+        }
+      ]
+    },
+    {
+      "id": "confront",
+      "mood": "defensive",
+      "text": "Where did you find that transfer stub?! Fine — I cut the funding and tipped off a buyer about the island coordinates! I never meant for the boat to sink! Alexander shouldn't have trusted anyone...",
+      "choices": [
+        {
+          "label": "Log Richard's partial confession.",
+          "next_node_id": null,
+          "decision_key": "confronted_richard",
+          "decision_value": "true",
+          "grants_clue_id": "clue_richard_confession",
+          "grants_clue_title": "Richard's Sabotage Admission",
+          "grants_clue_desc": "When confronted with the forged ledger, Richard admitted tipping off the syndicate and tampering with the expedition.",
+          "is_critical_clue": true
+        }
+      ]
+    }
+  ]
+}

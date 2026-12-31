@@ -1,0 +1,64 @@
+{
+  "level_id": 6,
+  "chapter_id": 2,
+  "chapter_title": "Secrets of the Past",
+  "title": "The Telegraph Room",
+  "subtitle": "Mainland Station \u2014 Annex",
+  "background_key": "backgrounds/room_06.png",
+  "intro_text": "Rows of brass keys sit silent beside coiled paper tape. One strip from October 18 still lies tucked beneath the clock.",
+  "objective_text": "Decode the storm telegraph strip and unlock the Dispatch Cabinet.",
+  "completion_text": "Chapter 2 complete! Three suspect summons unlock Chapter 3.",
+  "box_title": "Dispatch Cabinet",
+  "box_description": "Guards the coded telegram ordering the beacon sabotaged.",
+  "suspect_id": null,
+  "is_finale": false,
+  "requires_clues_for_box": 1,
+  "hotspots": [
+    {
+      "id": "l6_wire",
+      "label": "Coded Telegraph Strip",
+      "kind": "clue",
+      "rect": [
+        195,
+        390,
+        200,
+        120
+      ],
+      "inspect_text": "Timestamped 21:40: 'CUT LANTERN BEFORE MIDNIGHT. COORDINATES DELIVERED.'",
+      "sprite_key": "objects/letter",
+      "clue_id": "clue_sabotage_wire",
+      "clue_title": "Sabotage Telegram (21:40)",
+      "clue_description": "A telegram sent two hours before midnight ordered the cove beacon disabled.",
+      "is_critical_clue": true
+    },
+    {
+      "id": "l6_key",
+      "label": "Telegraph Brass Key",
+      "kind": "item",
+      "rect": [
+        510,
+        430,
+        150,
+        100
+      ],
+      "inspect_text": "Engraved with serial code '404'.",
+      "sprite_key": "objects/key",
+      "item_id": "item_signal_key",
+      "item_name": "Telegraph Key #404",
+      "item_description": "Matches the transmitter panel inside Blackwood Lighthouse."
+    },
+    {
+      "id": "l6_box",
+      "label": "Dispatch Cabinet",
+      "kind": "box",
+      "rect": [
+        900,
+        395,
+        200,
+        145
+      ],
+      "inspect_text": "Crack the 5-digit station lock to summon the three suspects.",
+      "sprite_key": "objects/box"
+    }
+  ]
+}

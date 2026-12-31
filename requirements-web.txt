@@ -1,0 +1,4 @@
+# Web dependencies for THE LOST TREASURE (mobile & browser edition)
+# Keeps desktop Pygame requirements.txt completely separate and untouched.
+Flask>=3.0.0
+waitress>=3.0.0

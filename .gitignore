@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Runtime saves & logs (never commit player save data or secrets)
+saves/*.db
+saves/*.db-journal
+saves/*.db-wal
+saves/*.db-shm
+saves_web/
+.env
+.env.*
+logs/
+*.log
+
+# Packaging / Build artifacts
+build/
+dist/
+*.spec
+
+# IDE / OS
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store

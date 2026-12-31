@@ -1,0 +1,96 @@
+{
+  "suspect_id": "eleanor",
+  "name": "Eleanor Ward",
+  "role": "Alexander's Research Assistant",
+  "personality": "Analytical, observant, cautious about who can be trusted.",
+  "motive_summary": "Hid a torn diary page for 28 years and sent the anonymous letter to test you.",
+  "portrait_key": "characters/eleanor",
+  "start_node_id": "start",
+  "nodes": [
+    {
+      "id": "start",
+      "mood": "guarded",
+      "text": "So you actually came to Blackwood Manor. Good. Before I answer anything — how much do you trust the official 1998 story?",
+      "choices": [
+        {
+          "label": "I think someone hid the truth.",
+          "next_node_id": "trust_earned",
+          "decision_key": "trusted_eleanor",
+          "decision_value": "true"
+        },
+        {
+          "label": "Ask why her initials match the recent manor break-in note.",
+          "next_node_id": "breakin"
+        },
+        {
+          "label": "Leave for now.",
+          "next_node_id": null
+        }
+      ]
+    },
+    {
+      "id": "trust_earned",
+      "mood": "relieved",
+      "text": "Then I picked the right investigator. I sent you the anonymous letter. Richard's men watched the archive for years — I couldn't expose the ledger alone, so I left the trail for someone sharp enough to solve it.",
+      "choices": [
+        {
+          "label": "Ask for the missing diary fragment.",
+          "next_node_id": "diary_page",
+          "grants_clue_id": "clue_eleanor_letter",
+          "grants_clue_title": "Eleanor's Anonymous Letter Key",
+          "grants_clue_desc": "Eleanor confirmed she sent the 2026 letter and kept a torn diary page warning of a 'betrayal inside the lantern room.'",
+          "is_critical_clue": true
+        },
+        {
+          "label": "Ask about Victor.",
+          "next_node_id": "about_victor"
+        }
+      ]
+    },
+    {
+      "id": "breakin",
+      "mood": "defensive",
+      "text": "I broke back in to rescue Alexander's diary before Richard could burn it! You should be questioning the partner who suddenly bought three estates two years after Alexander vanished.",
+      "choices": [
+        {
+          "label": "Apologize and ask her to share what she knows.",
+          "next_node_id": "trust_earned",
+          "decision_key": "trusted_eleanor",
+          "decision_value": "true"
+        },
+        {
+          "label": "Stay suspicious and leave.",
+          "next_node_id": null,
+          "decision_key": "trusted_eleanor",
+          "decision_value": "false"
+        }
+      ]
+    },
+    {
+      "id": "diary_page",
+      "mood": "neutral",
+      "text": "Alexander told me: 'The Heart isn't only sapphire and gold — it carries proof of who tried to bury my archive.' Guard the ledger carefully. And... don't judge Victor too quickly.",
+      "choices": [
+        {
+          "label": "Ask why she defends Victor.",
+          "next_node_id": "about_victor"
+        },
+        {
+          "label": "Thank her and continue investigating.",
+          "next_node_id": null
+        }
+      ]
+    },
+    {
+      "id": "about_victor",
+      "mood": "relieved",
+      "text": "Victor went to the cove right after the storm. If he burned the harbor log, ask yourself *who* he was hiding from the police — Alexander, or himself?",
+      "choices": [
+        {
+          "label": "Understood. I'll confront Victor with care.",
+          "next_node_id": null
+        }
+      ]
+    }
+  ]
+}

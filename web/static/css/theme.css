@@ -1,0 +1,85 @@
+/* THE LOST TREASURE — Dark Cinematic Mystery & Gold Design Tokens */
+
+:root {
+  --bg-deep: #0c0e14;
+  --bg-darker: #07090e;
+  --bg-panel: #151923;
+  --bg-panel-solid: #161a24;
+  --bg-card: #1b202d;
+  --bg-input: #0d1018;
+
+  --border: #3d4558;
+  --border-gold: #d4af5f;
+  --border-gold-dim: #7c6840;
+
+  --gold: #d4af5f;
+  --gold-bright: #e9c97b;
+  --emerald: #4ea87e;
+  --amber: #d98a3e;
+  --crimson: #c4565b;
+  --sky: #7cb6dc;
+
+  --text-primary: #eae6dc;
+  --text-muted: #989fb0;
+  --text-dim: #6c7385;
+
+  --font-display: Georgia, "Times New Roman", serif;
+  --font-body: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --font-mono: ui-monospace, "Cascadia Code", Consolas, monospace;
+
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --tap-min: 46px;
+  --safe-top: env(safe-area-inset-top, 0px);
+  --safe-bottom: env(safe-area-inset-bottom, 0px);
+  --shadow-card: 0 18px 46px rgba(0, 0, 0, 0.55);
+}
+
+*, *::before, *::after {
+  box-sizing: border-box;
+  -webkit-tap-highlight-color: transparent;
+}
+
+html, body {
+  margin: 0;
+  padding: 0;
+  min-height: 100dvh;
+  background: var(--bg-deep);
+  color: var(--text-primary);
+  font-family: var(--font-body);
+  font-size: 16px;
+  line-height: 1.5;
+  overscroll-behavior-y: contain;
+}
+
+button, input, textarea, select {
+  font-family: inherit;
+  color: inherit;
+}
+
+button {
+  cursor: pointer;
+  touch-action: manipulation;
+}
+
+a {
+  color: var(--gold);
+}
+
+@keyframes fadeSlideIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes pulseGlow {
+  0%, 100% { box-shadow: 0 0 0 0 rgba(212, 175, 95, 0.25); }
+  50% { box-shadow: 0 0 16px 3px rgba(212, 175, 95, 0.48); }
+}
+
+@keyframes floatMote {
+  0% { transform: translateY(0) translateX(0); opacity: 0; }
+  20% { opacity: 0.65; }
+  80% { opacity: 0.4; }
+  100% { transform: translateY(-110vh) translateX(24px); opacity: 0; }
+}

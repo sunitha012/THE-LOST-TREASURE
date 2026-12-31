@@ -1,0 +1,62 @@
+{
+  "level_id": 9,
+  "chapter_id": 3,
+  "chapter_title": "Three Suspects",
+  "title": "Victor's Boathouse",
+  "subtitle": "Interrogation \u2014 Victor Hale",
+  "background_key": "backgrounds/room_09.png",
+  "intro_text": "Coiled rope, sea salt, and old oars fill the weathered boathouse. Victor turns from the fogged harbor window as the floorboards creak.",
+  "objective_text": "Speak with Victor Hale and unlock his Sea Chest.",
+  "completion_text": "Chapter 3 complete! Victor's compass leads straight to the Hidden Island.",
+  "box_title": "Victor's Sea Chest",
+  "box_description": "An ironbound chest holding the nautical chart to Blackwood Cove.",
+  "suspect_id": "victor",
+  "is_finale": false,
+  "requires_clues_for_box": 1,
+  "hotspots": [
+    {
+      "id": "l9_suspect",
+      "label": "Speak with Victor Hale",
+      "kind": "suspect",
+      "rect": [
+        520,
+        220,
+        185,
+        290
+      ],
+      "inspect_text": "Ask Alexander's old friend why he burned the 1998 harbor log.",
+      "sprite_key": "objects/suspect_victor",
+      "suspect_id": "victor"
+    },
+    {
+      "id": "l9_oar",
+      "label": "Scorched Brass Compass",
+      "kind": "clue",
+      "rect": [
+        165,
+        425,
+        185,
+        115
+      ],
+      "inspect_text": "Its needle points steady west toward Blackwood Cove, engraved 'S.S. Horizon.'",
+      "sprite_key": "objects/lens",
+      "clue_id": "clue_horizon_compass",
+      "clue_title": "Horizon Escape Compass",
+      "clue_description": "Saved from the small rescue skiff that carried Alexander away alive.",
+      "is_critical_clue": false
+    },
+    {
+      "id": "l9_box",
+      "label": "Victor's Sea Chest",
+      "kind": "box",
+      "rect": [
+        900,
+        405,
+        195,
+        150
+      ],
+      "inspect_text": "Unlock Victor's chest to chart your passage to Blackwood Island.",
+      "sprite_key": "objects/box"
+    }
+  ]
+}

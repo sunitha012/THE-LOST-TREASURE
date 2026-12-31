@@ -1,0 +1,64 @@
+{
+  "level_id": 3,
+  "chapter_id": 1,
+  "chapter_title": "Mansion Mystery",
+  "title": "The Clockwork Vault",
+  "subtitle": "Blackwood Manor \u2014 Basement",
+  "background_key": "backgrounds/room_03.png",
+  "intro_text": "Behind the fireplace stands a sunken stone chamber. A recent muddy footprint proves someone else searched this vault only days ago.",
+  "objective_text": "Gather the break-in evidence and unlock the Vault Reliquary Safe.",
+  "completion_text": "Chapter 1 complete! You recover a receipt pointing to the 1998 Private Archive.",
+  "box_title": "Vault Reliquary Safe",
+  "box_description": "A reinforced steel vault guarding Chapter 2's archive coordinates.",
+  "suspect_id": null,
+  "is_finale": false,
+  "requires_clues_for_box": 1,
+  "hotspots": [
+    {
+      "id": "l3_note",
+      "label": "Muddy Footprint & Cufflink",
+      "kind": "clue",
+      "rect": [
+        180,
+        445,
+        195,
+        115
+      ],
+      "inspect_text": "A gold cufflink engraved 'R.V.' rests beside wet red clay near the floor grate.",
+      "sprite_key": "objects/clue_doc",
+      "clue_id": "clue_cufflink_rv",
+      "clue_title": "Gold Cufflink 'R.V.'",
+      "clue_description": "Dropped near the vault floor by someone matching Richard Vance's initials.",
+      "is_critical_clue": true
+    },
+    {
+      "id": "l3_lens",
+      "label": "Brass Magnifier",
+      "kind": "item",
+      "rect": [
+        490,
+        360,
+        145,
+        110
+      ],
+      "inspect_text": "Alexander's jeweler loupe makes micro-engraved dates effortless to read.",
+      "sprite_key": "objects/lens",
+      "item_id": "item_loupe",
+      "item_name": "Brass Magnifier",
+      "item_description": "Reveals faint stamp dates on old receipts and ledgers."
+    },
+    {
+      "id": "l3_box",
+      "label": "Vault Reliquary Safe",
+      "kind": "box",
+      "rect": [
+        880,
+        375,
+        210,
+        160
+      ],
+      "inspect_text": "Unlock the five digits to claim the archive clearance seal.",
+      "sprite_key": "objects/box"
+    }
+  ]
+}

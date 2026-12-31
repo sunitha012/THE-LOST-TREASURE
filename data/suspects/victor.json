@@ -1,0 +1,79 @@
+{
+  "suspect_id": "victor",
+  "name": "Victor Hale",
+  "role": "Alexander's Old Friend",
+  "personality": "Quiet, weathered, deeply loyal, haunted by a 28-year oath of silence.",
+  "motive_summary": "Burned the 1998 harbor log to erase Alexander's escape trail from the syndicate.",
+  "portrait_key": "characters/victor",
+  "start_node_id": "start",
+  "nodes": [
+    {
+      "id": "start",
+      "mood": "guarded",
+      "text": "I knew someone would eventually sail back toward Blackwood Cove. Just tell me this — are you hunting the sapphire, or are you trying to clear my friend's name?",
+      "choices": [
+        {
+          "label": "Ask why he burned the 1998 harbor log.",
+          "next_node_id": "harbor_log"
+        },
+        {
+          "label": "Promise to uncover the full truth for Alexander.",
+          "next_node_id": "oath",
+          "decision_key": "trusted_victor",
+          "decision_value": "true"
+        },
+        {
+          "label": "Leave without answering.",
+          "next_node_id": null
+        }
+      ]
+    },
+    {
+      "id": "harbor_log",
+      "mood": "defensive",
+      "text": "Because that log had the departure time of a small wooden skiff heading west *after* the storm broke! If Richard's syndicate saw that entry, they'd have hunted Alexander to the ends of the earth.",
+      "choices": [
+        {
+          "label": "Wait — are you saying Alexander survived?!",
+          "next_node_id": "survived",
+          "grants_clue_id": "clue_victor_oath",
+          "grants_clue_title": "Victor's Hidden Rescue",
+          "grants_clue_desc": "Victor revealed he burned the harbor log to hide Alexander's escape skiff after Richard sabotaged the beacon.",
+          "is_critical_clue": true
+        },
+        {
+          "label": "Step back and think.",
+          "next_node_id": null
+        }
+      ]
+    },
+    {
+      "id": "oath",
+      "mood": "relieved",
+      "text": "Twenty-eight years is a heavy promise. Look beneath the lighthouse floor on the island. Alexander kept one final entry there in 2023... he wanted the right person to know he finally found peace.",
+      "choices": [
+        {
+          "label": "Ask about the harbor log as well.",
+          "next_node_id": "harbor_log"
+        },
+        {
+          "label": "Thank Victor and continue.",
+          "next_node_id": null
+        }
+      ]
+    },
+    {
+      "id": "survived",
+      "mood": "relieved",
+      "text": "Aye. I pulled him off the rocks myself. He stayed in exile so the Heart of the Kingdom — and the proof against Richard — would stay safe until someone solved his locks. Go finish what he started.",
+      "choices": [
+        {
+          "label": "Promise to bring Richard's betrayal to light.",
+          "next_node_id": null,
+          "decision_key": "trusted_victor",
+          "decision_value": "true"
+        }
+      ]
+    }
+  ]
+}

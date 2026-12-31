@@ -1,0 +1,6 @@
+# Lean production dependencies for public web deployment (Render Free Tier).
+# Neither pygame nor Pillow is imported at runtime by the Flask web server.
+Flask>=3.0.0
+gunicorn>=22.0.0
+waitress>=3.0.0
+psycopg[binary]>=3.2.0

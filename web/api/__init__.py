@@ -1,0 +1,1 @@
+"""Web API blueprints package."""
